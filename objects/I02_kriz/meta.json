@@ -1,0 +1,19 @@
+{
+ "id": "I02_kriz",
+ "name": "Keltský kříž s kruhem a podstavcem",
+ "category": "Hřbitov a podzemí",
+ "description": "Keltský kříž s kruhem a podstavcem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.9,
+  1.9,
+  0.35
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

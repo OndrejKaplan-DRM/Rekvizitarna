@@ -1,0 +1,19 @@
+{
+ "id": "F01_barel",
+ "name": "Ocelový barel 200 l",
+ "category": "Průmysl a sci-fi",
+ "description": "Ocelový barel 200 l.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.6,
+  0.9,
+  0.6
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

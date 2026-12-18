@@ -1,0 +1,19 @@
+{
+ "id": "D04_truhla",
+ "name": "Truhla s kováním, zámkem a oblým víkem",
+ "category": "Nábytek",
+ "description": "Truhla s kováním, zámkem a oblým víkem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.04,
+  0.74,
+  0.595
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

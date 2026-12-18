@@ -1,0 +1,19 @@
+{
+ "id": "G01_matice",
+ "name": "Šestihranná matice M24",
+ "category": "Strojní díly",
+ "description": "Šestihranná matice M24.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.04,
+  0.019,
+  0.036
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

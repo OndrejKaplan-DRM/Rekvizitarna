@@ -1,0 +1,19 @@
+{
+ "id": "E04_kotlik",
+ "name": "Kotlík na trojnožce s řetězem a ohništěm",
+ "category": "Nádobí a kuchyně",
+ "description": "Kotlík na trojnožce s řetězem a ohništěm.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.98,
+  1.478,
+  0.959
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "I01_nahrobek",
+ "name": "Jednoduchý náhrobek",
+ "category": "Hřbitov a podzemí",
+ "description": "Jednoduchý náhrobek.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.8,
+  1.1,
+  0.3
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

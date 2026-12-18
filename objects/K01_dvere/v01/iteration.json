@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-13",
+ "label": "v1: pilot pro xEngine – kvádry dveří z xForge převedené do Sculty jedna ku jedné (funkce dobrá, vzhled z roku 1980).",
+ "tris": 1264,
+ "verts": 1849,
+ "draws": 5,
+ "skins": [
+  {
+   "id": "v1",
+   "name": "Barvy materiálů (bez textur)",
+   "swatch": "#5a3a1e",
+   "tiers": {
+    "one": {
+     "url": "K01_dvere_v01.glb",
+     "bytes": 71164,
+     "gzip": null,
+     "gpu_textures": 0,
+     "gpu_geometry": 66752,
+     "cpu_decoded": 0
+    }
+   }
+  }
+ ],
+ "work": {
+  "minutes": 40,
+  "estimate": true,
+  "runs": 6,
+  "build_s": 0.06,
+  "source_chars": 2548,
+  "note": "Pilot v xEngineMerge (D-075): dveře 1,0 × 2,1 m na stejné kostře jako xForge; Sculta 62 ms."
+ }
+}

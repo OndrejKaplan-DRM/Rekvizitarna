@@ -1,0 +1,19 @@
+{
+ "id": "E02_korbel",
+ "name": "Cínový korbel s víčkem a uchem",
+ "category": "Nádobí a kuchyně",
+ "description": "Cínový korbel s víčkem a uchem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.144,
+  0.193,
+  0.104
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

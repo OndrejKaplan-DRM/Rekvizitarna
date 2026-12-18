@@ -1,0 +1,11 @@
+# Kuličkové ložisko 6205
+units("mm")
+_outer = pipe(26, 21.5, 15, segs=96) | bevel(all, 0.6) | cut(torus(19.25, 4, segs=96, rings=24))
+_inner = pipe(16.5, 12.5, 15, segs=96) | bevel(all, 0.6) | cut(torus(19.25, 4, segs=96, rings=24))
+krouzky = union([_outer, _inner]) | mat("lozisk_ocel", color=(0.75,0.77,0.8), metallic=0.95, roughness=0.2)
+kulicky = sphere(3.97, segs=24, rings=16, at=[(19.25*cos(2*pi*i/9), 19.25*sin(2*pi*i/9), 0) for i in range(9)]) | mat("kulicky", color=(0.85,0.86,0.88), metallic=1, roughness=0.1)
+klec = pipe(21.0, 17.5, 3, segs=96) | cut(sphere(4.4, segs=24, rings=12, at=[(19.25*cos(2*pi*i/9), 19.25*sin(2*pi*i/9), 0) for i in range(9)])) | mat("mosaz", color=(0.7,0.55,0.25), metallic=0.8, roughness=0.4)
+# --- UV pro textury (LSCM)
+krouzky = krouzky | unwrap()
+kulicky = kulicky | unwrap()
+klec = klec | unwrap()

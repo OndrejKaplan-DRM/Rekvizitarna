@@ -1,0 +1,19 @@
+{
+ "id": "J02_kos",
+ "name": "Perforovaný odpadkový koš na sloupku",
+ "category": "Město a ulice",
+ "description": "Perforovaný odpadkový koš na sloupku.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.46,
+  1.0,
+  0.53
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

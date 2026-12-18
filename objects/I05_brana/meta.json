@@ -1,0 +1,19 @@
+{
+ "id": "I05_brana",
+ "name": "Kovaná hřbitovní brána se spirálami, hroty a pilíři",
+ "category": "Hřbitov a podzemí",
+ "description": "Kovaná hřbitovní brána se spirálami, hroty a pilíři.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  3.0,
+  2.7,
+  0.5
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

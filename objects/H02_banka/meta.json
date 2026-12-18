@@ -1,0 +1,19 @@
+{
+ "id": "H02_banka",
+ "name": "Erlenmeyerova baňka 250 ml se zátkou",
+ "category": "Laboratoř",
+ "description": "Erlenmeyerova baňka 250 ml se zátkou.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.086,
+  0.155,
+  0.086
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

@@ -1,0 +1,10 @@
+# Zárubeň dveří 1,0 × 2,1 m (uzel frame, počátek = střed prahu). Souřadnice Sculty: x = X dveří, y = −Z dveří, z = výška.
+# Rozměry jako xForge doorHinged: zárubeň 5 cm, hloubka ±0,11 m. Hrany zkosené, na lících drážky.
+_j = box(0.05, 0.22, 2.1, z0=0) | bevel(sharp, 0.004)
+_hd = box(0.902, 0.22, 0.05, z0=2.05) | bevel(sharp, 0.004)
+_gv = box(0.005, 0.006, 2.02, z0=0.0)
+_gh = box(0.96, 0.006, 0.005, z0=2.073)
+part = union([_j | move(-0.475, 0, 0), _j | move(0.475, 0, 0), _hd])
+  | cut(_gv, at=[(-0.475, 0.11, 0), (-0.475, -0.11, 0), (0.475, 0.11, 0), (0.475, -0.11, 0)])
+  | cut(_gh, at=[(0, 0.11, 0), (0, -0.11, 0)])
+  | smooth(40)

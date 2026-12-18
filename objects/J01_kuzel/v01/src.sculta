@@ -1,0 +1,8 @@
+# Dopravní kužel s reflexními pruhy
+kuzel = cone(0.16, 0.025, 0.7, segs=24, z0=0.03) | mat("oranzova", color=(1,0.4,0.05), roughness=0.6)
+pruhy = [cone(0.124, 0.106, 0.1, segs=24, z0=0.25), cone(0.077, 0.063, 0.08, segs=24, z0=0.47)] | mat("reflex", color=(0.95,0.95,0.95), roughness=0.2)
+podstava = box(0.38, 0.38, 0.03, z0=0) | bevel(vertical, 0.04, segs=2) | mat("cerna_guma", color=(0.1,0.1,0.1), roughness=0.9)
+# --- UV pro textury (LSCM)
+kuzel = kuzel | unwrap()
+pruhy = pruhy | unwrap()
+podstava = podstava | unwrap()

@@ -1,0 +1,7 @@
+# Klika s rozetou na obou lících (uzel handle v ose čtyřhranu, páka míří k pantům −X). Mosaz.
+_ros = cyl(0.026, 0.008, segs=32, axis=y) | bevel(sharp, 0.002, segs=2)
+_neck = cyl(0.009, 0.03, segs=24, axis=y)
+def lever(s) = tube([(0, s*0.05, 0), (-0.02, s*0.062, 0), (-0.06, s*0.066, 0.002), (-0.115, s*0.064, -0.004)], r=0.008)
+_tip = sphere(0.0085, segs=16, rings=10)
+part = union([_ros | move(0, 0.024, 0), _ros | move(0, -0.024, 0), _neck | move(0, 0.04, 0), _neck | move(0, -0.04, 0), lever(1), lever(-1), _tip | move(-0.115, 0.064, -0.004), _tip | move(-0.115, -0.064, -0.004)])
+  | decimate(0.2) | smooth(35)

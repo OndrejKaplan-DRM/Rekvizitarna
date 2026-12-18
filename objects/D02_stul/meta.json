@@ -1,0 +1,19 @@
+{
+ "id": "D02_stul",
+ "name": "Selský stůl s trnoží",
+ "category": "Nábytek",
+ "description": "Selský stůl s trnoží.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.6,
+  0.78,
+  0.85
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

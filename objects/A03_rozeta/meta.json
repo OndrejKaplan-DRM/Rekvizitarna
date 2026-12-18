@@ -1,0 +1,19 @@
+{
+ "id": "A03_rozeta",
+ "name": "Kružbové okno",
+ "category": "Gotická architektura",
+ "description": "Kružbové okno – rozeta s osmi okny a kruhy.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  3.0,
+  3.0,
+  0.25
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

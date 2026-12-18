@@ -1,0 +1,5 @@
+# Tři panty na straně otevírání (−Z dveří = +y Sculty), u osy pantů (uzel leaf). Válec se zkosenými konci a list.
+_k = cyl(0.008, 0.1, segs=8) | bevel(sharp, 0.0015)
+_l = box(0.022, 0.003, 0.09) | bevel(vertical, 0.002)
+part = union([_k | move(-0.001, 0.027, y) for y in [0.30, 1.05, 1.80]] + [_l | move(0.012, 0.0215, y) for y in [0.30, 1.05, 1.80]])
+  | smooth(40)

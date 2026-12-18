@@ -1,0 +1,19 @@
+{
+ "id": "B01_dyka",
+ "name": "Dýka",
+ "category": "Zbraně a výstroj",
+ "description": "Dýka.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.503,
+  0.036,
+  0.11
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

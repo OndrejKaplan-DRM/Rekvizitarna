@@ -1,0 +1,7 @@
+# Dřevěná bedna s lištami
+_box = box(0.8, 0.6, 0.6, z0=0) | bevel(all, 0.012, segs=2)
+_slats = box(0.82, 0.62, 0.06, at=[(0,0,0.04),(0,0,0.56)])
+_diag = box(0.9, 0.62, 0.06) | rot(0, 36, 0) | move(0, 0, 0.3) | intersect(box(0.81, 0.7, 0.58, z0=0.01))
+bedna = union([_box, _slats, _diag]) | mat("drevo_svetle", color=(0.62,0.46,0.28), roughness=0.85)
+# --- UV pro textury (LSCM)
+bedna = bedna | unwrap()

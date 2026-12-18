@@ -1,0 +1,19 @@
+{
+ "id": "F04_generator",
+ "name": "Dieselový generátor s chladicími žebry a výfukem",
+ "category": "Průmysl a sci-fi",
+ "description": "Dieselový generátor s chladicími žebry a výfukem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.61,
+  1.35,
+  0.8
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

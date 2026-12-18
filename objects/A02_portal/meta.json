@@ -1,0 +1,19 @@
+{
+ "id": "A02_portal",
+ "name": "Lomený gotický portál se sloupky a schody",
+ "category": "Gotická architektura",
+ "description": "Lomený gotický portál se sloupky a schody.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  3.0,
+  4.752,
+  2.15
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

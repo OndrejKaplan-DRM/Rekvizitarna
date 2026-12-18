@@ -1,0 +1,19 @@
+{
+ "id": "C01_bedna",
+ "name": "Dřevěná bedna s lištami",
+ "category": "Vesnice a hospodářství",
+ "description": "Dřevěná bedna s lištami.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.82,
+  0.6,
+  0.62
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "A04_schodiste",
+ "name": "Točité schodiště se středovým sloupem a zábradlím",
+ "category": "Gotická architektura",
+ "description": "Točité schodiště se středovým sloupem a zábradlím.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  2.364,
+  5.215,
+  2.364
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

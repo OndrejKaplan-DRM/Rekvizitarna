@@ -1,0 +1,6 @@
+# Trojnohá stolička
+_seat = cyl(0.18, 0.04, segs=24, z0=0.42) | bevel(top_rim, 0.01)
+_legs = [cyl(0.02, 0.46, segs=8, at=(0, 0, 0.21)) | rot(-10, 0, 0) | move(0, -0.11, 0) | rot(0, 0, i*120) for i in range(3)]
+stolicka = _seat | add(_legs) | mat("drevo_svetle", color=(0.62,0.46,0.28), roughness=0.85)
+# --- UV pro textury (LSCM)
+stolicka = stolicka | unwrap()

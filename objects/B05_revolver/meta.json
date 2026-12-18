@@ -1,0 +1,19 @@
+{
+ "id": "B05_revolver",
+ "name": "Retro revolver",
+ "category": "Zbraně a výstroj",
+ "description": "Retro revolver.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.285,
+  0.177,
+  0.044
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

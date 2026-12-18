@@ -1,0 +1,7 @@
+# Jednoduchý náhrobek
+_slab = box(0.6, 0.15, 0.7, z0=0.1) | add(cyl(0.3, 0.15, segs=48, axis=y, at=(0,0,0.8)) | intersect(box(0.6, 0.2, 0.31, z0=0.8)))
+_base = box(0.8, 0.3, 0.1, z0=0) | bevel(top_rim, 0.02, segs=3)
+nahrobek = union([_slab, _base]) | cut(box(0.03, 0.05, 0.3, at=(0,-0.08,0.65))) | cut(box(0.18, 0.05, 0.03, at=(0,-0.08,0.72)))
+  | mat("zula", color=(0.5,0.5,0.52), roughness=0.85)
+# --- UV pro textury (LSCM)
+nahrobek = nahrobek | unwrap()

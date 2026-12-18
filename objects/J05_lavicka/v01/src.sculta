@@ -1,0 +1,13 @@
+# Parková lavička s litinovými bočnicemi a laťkami
+_side = extrude2d([(-0.3,0),(-0.22,0),(-0.18,0.38),(0.2,0.38),(0.26,0),(0.32,0),(0.27,0.45),(-0.15,0.45),(-0.28,0.95),(-0.33,0.94),(-0.22,0.43)], -0.025, 0.025)
+  | bevel(sharp, 0.006, segs=3) | cut(cyl(0.06, 0.1, segs=48, at=[(0.04,0.2,0),(-0.24,0.7,0)])) | rot(90, 0, 90)
+_orn = [torus(0.06, 0.012, segs=48, rings=12) | rot(0,90,0) | move(0, 0.04, 0.2), torus(0.06, 0.012, segs=48, rings=12) | rot(0,90,0) | move(0, -0.24, 0.7)]
+_bside = union([_side] + _orn)
+bocnice = inst(_bside | unwrap() | mat("litina", color=(0.12,0.12,0.13), metallic=0.7, roughness=0.55), at=[(-0.8,0,0),(0.8,0,0)])
+_seat = [box(1.8, 0.07, 0.035, at=(0, -0.15 + i*0.085, 0.47)) | bevel(all, 0.008, segs=3) for i in range(5)]
+_back = [box(1.8, 0.035, 0.08, at=(0, 0, 0.0)) | bevel(all, 0.008, segs=3) | rot(-22, 0, 0) | move(0, -0.2 - i*0.04, 0.6 + i*0.1) for i in range(4)]
+latky = union(_seat + _back) | mat("modrin", color=(0.6,0.42,0.25), roughness=0.7)
+srouby = sphere(0.012, segs=16, rings=8, at=[(-0.8 + 1.6*(i%2), -0.15 + (i//2)*0.085, 0.49) for i in range(10)]) | mat("ocel_s", color=(0.6,0.6,0.62), metallic=0.9, roughness=0.3)
+# --- UV pro textury (LSCM)
+latky = latky | unwrap()
+srouby = srouby | unwrap()

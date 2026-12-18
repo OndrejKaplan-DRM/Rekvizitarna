@@ -1,0 +1,10 @@
+# Dýka
+_blade = extrude2d([(0,0.02),(0.32,0.015),(0.36,0),(0.32,-0.015),(0,-0.02)], -0.004, 0.004)
+_guard = box(0.02, 0.11, 0.022, at=(-0.01, 0, 0))
+_grip = cyl(0.012, 0.1, segs=12, axis=x, at=(-0.07, 0, 0))
+_pommel = sphere(0.018, segs=12, rings=8, at=(-0.125, 0, 0))
+dyka = _blade | mat("ocel", color=(0.75,0.77,0.8), metallic=0.9, roughness=0.3)
+jilec = union([_guard, _grip, _pommel]) | mat("mosaz", color=(0.7,0.55,0.25), metallic=0.8, roughness=0.4)
+# --- UV pro textury (LSCM)
+dyka = dyka | unwrap()
+jilec = jilec | unwrap()

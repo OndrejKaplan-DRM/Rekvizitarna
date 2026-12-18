@@ -1,0 +1,19 @@
+{
+ "id": "D01_stolicka",
+ "name": "Trojnohá stolička",
+ "category": "Nábytek",
+ "description": "Trojnohá stolička.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.36,
+  0.483,
+  0.36
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

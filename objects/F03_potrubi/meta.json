@@ -1,0 +1,19 @@
+{
+ "id": "F03_potrubi",
+ "name": "Potrubní uzel",
+ "category": "Průmysl a sci-fi",
+ "description": "Potrubní uzel – koleno, příruby, ventil s ručním kolem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.72,
+  1.8,
+  0.4
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

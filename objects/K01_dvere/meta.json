@@ -1,0 +1,32 @@
+{
+  "id": "K01_dvere",
+  "name": "Lamelové dveře",
+  "category": "Stavební prvky a interiér",
+  "description": "Moderní bezfalcové dveře 80/197: 33 půlkulatých lamel na obou stranách, rámeček, obložková zárubeň 150 mm s pokosovými obložkami a stínovou drážkou, klika na kulaté rozetě a štítek s klíčem (rozteč 72 mm), skryté závěsy.",
+  "inspiration": {
+    "kind": "inspirováno",
+    "note": "Současný trend lamelových (reeded) dveří a nábytku 2023–2026: svislé půlkulaté lamely, minimální kování, skryté závěsy. Konkrétní výrobek jsem nekopírovala; rozměry podle české normy dveří 80/197."
+  },
+  "size_m": [0.946, 2.076, 0.18],
+  "view_dist": 1.7,
+  "dynamic": true,
+  "motion": "Křídlo na pantu s tlumenou pružinou (samozavírač, doraz s odskokem), klika s vratnou pružinou. Otevření: klika dolů, po 0,25 s se křídlo pohne, klika se vrátí.",
+  "joints": [
+    {"id": "kridlo", "name": "Křídlo", "type": "hinge", "node": "kridlo", "axis": [0, -1, 0], "limits": [0, 100], "k": 18, "zeta": 0.7, "bounce": 0.25},
+    {"id": "klika", "name": "Klika", "type": "hinge", "node": "klika", "axis": [0, 0, 1], "limits": [0, 40], "k": 260, "zeta": 0.6, "bounce": 0.1}
+  ],
+  "actions": [
+    {"name": "Otevřít", "seq": [["klika", 38], 250, ["kridlo", 95, {"k": 18, "zeta": 0.7}], 350, ["klika", 0]]},
+    {"name": "Zavřít", "seq": [["kridlo", 0, {"k": 18, "zeta": 0.75}]]},
+    {"name": "Zabouchnout", "seq": [["kridlo", 0, {"k": 90, "zeta": 0.18}]]},
+    {"name": "Klika", "seq": [["klika", 38], 400, ["klika", 0]]},
+    {"name": "Pootevřít", "seq": [["klika", 38], 200, ["kridlo", 25, {"k": 14, "zeta": 0.8}], 300, ["klika", 0]]}
+  ],
+  "states": [
+    {"id": "zavreno", "name": "Zavřeno", "joints": {"kridlo": 0, "klika": 0}},
+    {"id": "pootevreno", "name": "Pootevřeno", "joints": {"kridlo": 25}},
+    {"id": "otevreno", "name": "Otevřeno", "joints": {"kridlo": 95}}
+  ],
+  "staging": {"wall": {"width": 2.4, "height": 2.7, "thickness": 0.15, "opening": [0.856, 2.006], "color": 15265755}},
+  "behaviors": []
+}

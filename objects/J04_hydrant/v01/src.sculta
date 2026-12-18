@@ -1,0 +1,10 @@
+# Nadzemní hydrant s víčky a šrouby
+_body = revolve([(0.0,0),(0.16,0),(0.16,0.05),(0.12,0.08),(0.11,0.6),(0.13,0.62),(0.13,0.66),(0.1,0.7),(0.06,0.78),(0.0,0.8)], segs=64)
+_nozzles = cyl(0.05, 0.36, segs=48, axis=x, at=(0,0,0.45)) | add(cyl(0.06, 0.12, segs=48, axis=y, at=(0,-0.12,0.42)))
+_caps = cyl(0.058, 0.04, segs=6, axis=x, at=[(0.19,0,0.45),(-0.19,0,0.45)]) | add(cyl(0.068, 0.04, segs=6, axis=y, at=(0,-0.2,0.42)))
+_bolts = cyl(0.012, 0.04, segs=6, at=[(0.14*cos(2*pi*i/12), 0.14*sin(2*pi*i/12), 0.065) for i in range(12)] + [(0.12*cos(2*pi*i/10), 0.12*sin(2*pi*i/10), 0.67) for i in range(10)])
+_nut = cyl(0.025, 0.04, segs=5, z0=0.79)
+_chains = [torus(0.012, 0.003, segs=12, rings=6) | rot((i%2)*90, 0, 0) | move(0.1 + i*0.0, 0.0, 0.43 - i*0.018) for i in range(8)]
+hydrant = union([_body, _nozzles, _caps, _bolts, _nut] + _chains) | mat("cervena", color=(0.75,0.08,0.06), metallic=0.4, roughness=0.45) | smooth(40)
+# --- UV pro textury (LSCM)
+hydrant = hydrant | unwrap()

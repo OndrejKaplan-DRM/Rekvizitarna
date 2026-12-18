@@ -1,0 +1,17 @@
+# odvozené výstupy: vyrobí je tools/build.py jedním příkazem
+objects/*/v*/gen/
+objects/*/v*/out/*.glb
+objects/*/v*/out/*.jpg
+objects/*/v*/review/*.jpg
+!objects/*/v*/review/*_sheet.jpg
+tools/libnoise.so
+__pycache__/
+node_modules/
+.std/out/
+site/dist/
+# std
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

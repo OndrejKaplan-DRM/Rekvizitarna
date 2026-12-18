@@ -1,0 +1,10 @@
+# Točité schodiště se středovým sloupem a zábradlím
+n = 24
+_steps = [box(1.1, 0.42, 0.06, at=(0.62, 0, 0.18 + i*0.18)) | bevel(all, 0.01) | rot(0, 0, i*15) for i in range(n)]
+_core = cyl(0.14, 4.6, segs=24, z0=0)
+_posts = [cyl(0.02, 0.9, segs=8, at=(1.12, 0, 0.6 + i*0.18)) | rot(0, 0, i*15) for i in range(n)]
+_rail = tube([(1.12*cos(i*15*pi/180), 1.12*sin(i*15*pi/180), 1.05 + i*0.18) for i in range(n)], r=0.03)
+schodiste = _core | add(_steps) | add(_posts) | add(_rail)
+  | mat("kamen_tmavy", color=(0.45,0.43,0.40), roughness=0.9)
+# --- UV pro textury (LSCM)
+schodiste = schodiste | unwrap()

@@ -1,0 +1,19 @@
+{
+ "id": "C05_vodnikolo",
+ "name": "Vodní kolo s lopatkami a žlabem",
+ "category": "Vesnice a hospodářství",
+ "description": "Vodní kolo s lopatkami a žlabem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  2.95,
+  3.1,
+  1.8
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

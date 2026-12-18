@@ -1,0 +1,271 @@
+{
+ "id": "A05_kasna",
+ "iteration": 2,
+ "bake": {
+  "size": 2048,
+  "smooth_angle": 40,
+  "uv_angle": 50,
+  "uv_margin": 0.0025,
+  "ao_samples": 32,
+  "ao_distance": 0.5,
+  "cage": 0.012,
+  "cull_hidden": true,
+  "ground_y": 0.0,
+  "dist": 0.04,
+  "bevel": 0.004,
+  "part": {
+   "basin": {
+    "cage": 0.012,
+    "dist": 0.07
+   },
+   "colonettes": {
+    "cage": 0.012,
+    "dist": 0.04
+   },
+   "bowl1": {
+    "cage": 0.018,
+    "dist": 0.05
+   },
+   "bowl2": {
+    "cage": 0.012,
+    "dist": 0.035
+   },
+   "column": {
+    "cage": 0.035,
+    "dist": 0.07
+   },
+   "fiala": {
+    "cage": 0.035,
+    "dist": 0.07
+   },
+   "shaft2": {
+    "cage": 0.02,
+    "dist": 0.05
+   },
+   "spouts1": {
+    "cage": 0.01,
+    "dist": 0.03
+   },
+   "spouts2": {
+    "cage": 0.008,
+    "dist": 0.02
+   },
+   "step": {
+    "cage": 0.01,
+    "dist": 0.03
+   },
+   "kytka": {
+    "cage": 0.03,
+    "dist": 0.06
+   },
+   "kytka2": {
+    "cage": 0.03,
+    "dist": 0.06
+   }
+  },
+  "pair": {
+   "kytka2": "kytka"
+  },
+  "uv": "abf",
+  "supersample": 2
+ },
+ "skins": [
+  {
+   "id": "piskovec",
+   "name": "Pískovec s mechem",
+   "material": "sandstone",
+   "opt": {
+    "water": [
+     {
+      "y": 0.99,
+      "parts": [
+       "basin",
+       "column"
+      ],
+      "r": 1.4
+     },
+     {
+      "y": 1.95,
+      "parts": [
+       "bowl1",
+       "shaft2"
+      ],
+      "r": 0.8
+     },
+     {
+      "y": 2.525,
+      "parts": [
+       "bowl2",
+       "fiala"
+      ],
+      "r": 0.38
+     }
+    ],
+    "streak_parts": [
+     "bowl1",
+     "bowl2",
+     "column",
+     "shaft2",
+     "spouts1",
+     "spouts2"
+    ],
+    "moss": 1.0,
+    "lichen": 1.0
+   }
+  },
+  {
+   "id": "mramor",
+   "name": "Bílý mramor",
+   "material": "marble",
+   "opt": {
+    "water": [
+     {
+      "y": 0.99,
+      "parts": [
+       "basin",
+       "column"
+      ],
+      "r": 1.4
+     },
+     {
+      "y": 1.95,
+      "parts": [
+       "bowl1",
+       "shaft2"
+      ],
+      "r": 0.8
+     },
+     {
+      "y": 2.525,
+      "parts": [
+       "bowl2",
+       "fiala"
+      ],
+      "r": 0.38
+     }
+    ],
+    "streak_parts": [
+     "bowl1",
+     "bowl2",
+     "column",
+     "shaft2",
+     "spouts1",
+     "spouts2"
+    ]
+   }
+  },
+  {
+   "id": "bronz",
+   "name": "Patinovaný bronz",
+   "material": "bronze",
+   "opt": {
+    "water": [
+     {
+      "y": 0.99,
+      "parts": [
+       "basin",
+       "column"
+      ],
+      "r": 1.4
+     },
+     {
+      "y": 1.95,
+      "parts": [
+       "bowl1",
+       "shaft2"
+      ],
+      "r": 0.8
+     },
+     {
+      "y": 2.525,
+      "parts": [
+       "bowl2",
+       "fiala"
+      ],
+      "r": 0.38
+     }
+    ],
+    "streak_parts": [
+     "bowl1",
+     "bowl2",
+     "column",
+     "shaft2",
+     "spouts1",
+     "spouts2"
+    ]
+   },
+   "ao_strength": 0.7
+  }
+ ],
+ "water": [
+  {
+   "type": "disk",
+   "name": "w_basin",
+   "y": 0.99,
+   "r": 1.39,
+   "segs": 8,
+   "rot": 22.5
+  },
+  {
+   "type": "disk",
+   "name": "w_bowl1",
+   "y": 1.95,
+   "r": 0.795,
+   "segs": 16
+  },
+  {
+   "type": "disk",
+   "name": "w_bowl2",
+   "y": 2.525,
+   "r": 0.37,
+   "segs": 12
+  },
+  {
+   "type": "jets",
+   "name": "w_jet1",
+   "angles": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "r0": 0.98,
+   "y0": 1.935,
+   "y1": 0.99,
+   "v": 0.75,
+   "segs": 5,
+   "width": 0.035
+  },
+  {
+   "type": "jets",
+   "name": "w_jet2",
+   "angles": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "r0": 0.53,
+   "y0": 2.518,
+   "y1": 1.95,
+   "v": 0.45,
+   "segs": 4,
+   "width": 0.022
+  }
+ ],
+ "sources": {
+  "hi": [
+   "gen/params_hi.sculta",
+   "parts.sculta",
+   "detail.sculta",
+   "place.sculta"
+  ],
+  "lo": [
+   "gen/params_lo.sculta",
+   "parts.sculta",
+   "place.sculta"
+  ]
+ },
+ "review_tier": "hi",
+ "budget_tris": 1700
+}

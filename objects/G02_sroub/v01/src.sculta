@@ -1,0 +1,10 @@
+# Šroub se šestihrannou hlavou a závitem, s podložkou
+units("mm")
+_head = cyl(18, 15, segs=6, z0=0) | bevel(top_rim, 1.5, segs=2)
+_shank = cyl(10, 20, segs=48, z0=-19)
+_thread = thread(9.2, 12, 3, 14) | align_z0(-62)
+sroub = _head | add(_shank) | add(_thread) | mat("ocel", color=(0.62,0.64,0.68), metallic=0.9, roughness=0.3)
+podlozka = pipe(22, 12.5, 3, segs=64, z0=-3.2) | mat("ocel_zinek", color=(0.7,0.72,0.72), metallic=0.9, roughness=0.3)
+# --- UV pro textury (LSCM)
+sroub = sroub | unwrap()
+podlozka = podlozka | unwrap()

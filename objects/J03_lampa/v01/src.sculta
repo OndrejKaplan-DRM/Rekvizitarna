@@ -1,0 +1,11 @@
+# Historická pouliční lampa
+sloup = revolve([(0.0,0),(0.18,0),(0.18,0.08),(0.12,0.15),(0.1,0.5),(0.07,0.6),(0.06,2.8),(0.08,2.85),(0.08,2.9),(0.0,2.9)], segs=32)
+  | add(cyl(0.065, 0.03, segs=32, at=[(0,0,1.0),(0,0,2.0)]))
+  | mat("litina_zelena", color=(0.12,0.2,0.15), metallic=0.7, roughness=0.5)
+_cage = revolve([(0.04,2.9),(0.16,3.0),(0.2,3.4),(0.24,3.45),(0.12,3.6),(0.04,3.7),(0.0,3.75),(0.0,2.9)], segs=6)
+lucerna = _cage | cut(box(0.6, 0.3, 0.35, at=(0,0,3.2)) | rot(0,0,0)) | cut(box(0.3, 0.6, 0.35, at=(0,0,3.2))) | mat("litina_zelena2", color=(0.12,0.2,0.15), metallic=0.7, roughness=0.5)
+sklo = revolve([(0.0,2.98),(0.15,3.0),(0.19,3.4),(0.0,3.4)], segs=6) | mat("sklo_lampa", color=(1,0.9,0.7), emissive=(1,0.8,0.5), emissive_strength=2, alpha=0.7)
+# --- UV pro textury (LSCM)
+sloup = sloup | unwrap()
+lucerna = lucerna | unwrap()
+sklo = sklo | unwrap()

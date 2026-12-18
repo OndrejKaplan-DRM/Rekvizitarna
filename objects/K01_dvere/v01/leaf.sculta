@@ -1,0 +1,7 @@
+# Křídlo dveří (uzel leaf, počátek = osa pantů). Vnějšek jako xForge: x 0,005–0,895, výška 0,01–2,04, tloušťka ±0,02.
+# Rámová konstrukce: na obou lících dvě kapsy 6 mm pro kazety, zkosené hrany.
+_slab = box(0.89, 0.04, 2.03, at=(0.45, 0, 1.025)) | bevel(sharp, 0.003, segs=2)
+_pk = box(0.66, 0.012, 0.72)
+part = _slab
+  | cut(_pk, at=[(0.45, 0.02, 0.56), (0.45, 0.02, 1.50), (0.45, -0.02, 0.56), (0.45, -0.02, 1.50)])
+  | smooth(40)

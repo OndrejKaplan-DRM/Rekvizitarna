@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-18",
+ "scores": {"Silueta a proporce": 3, "Detail a rytmus": 1, "Materiál a stáří": 1, "Hospodárnost": 2, "Technická čistota": 4, "Pohyb a stavy": 2},
+ "notes": [
+  "Funkčně správné (kostra, kolize a těsnění z xForge), vzhledem dveře z výslechové místnosti roku 1980: rovné kvádry, kazety bez profilu, klika jako trubka.",
+  "Z 1 264 △ připadla polovina na kliku a panty; plochy, které divák vidí, nemají nic.",
+  "Bez textur, bez kresby dřeva; směr kresby by navíc šel napříč svislými vlysy (nález pilotu)."
+ ],
+ "next": ["současný návrh (lamely, skryté závěsy, minimální kování)", "kresba dřeva podle delší strany každého dílu", "pohyb s váhou: pružina, tlumení, klika s vratnou pružinou"]
+}

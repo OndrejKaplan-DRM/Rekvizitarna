@@ -1,0 +1,19 @@
+{
+ "id": "C04_vozik",
+ "name": "Dvoukolový vozík s loukoťovými koly",
+ "category": "Vesnice a hospodářství",
+ "description": "Dvoukolový vozík s loukoťovými koly.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  2.705,
+  1.42,
+  1.4
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

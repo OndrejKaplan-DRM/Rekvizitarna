@@ -1,0 +1,12 @@
+# Truhla s kováním, zámkem a oblým víkem
+_body = box(1.0, 0.55, 0.45, z0=0) | bevel(vertical, 0.015, segs=2)
+_lid = cyl(0.275, 1.0, segs=48, axis=x, at=(0,0,0.45)) | intersect(box(1.0, 0.56, 0.3, z0=0.45))
+truhla = _body | add(_lid) | mat("drevo", color=(0.5,0.33,0.2), roughness=0.85)
+_bands = [box(0.06, 0.57, 0.46, at=(u,0,0.23)) | add(pipe(0.29, 0.27, 0.06, segs=48, axis=x, at=(u,0,0.45)) | intersect(box(0.1, 0.6, 0.32, at=(u,0,0.6)))) for u in [-0.38, 0.0, 0.38]]
+_rivets = sphere(0.009, segs=10, rings=6, at=[(-0.38 + 0.38*(i//8) - 0.02 + 0.04*((i//4)%2), 0.288, 0.05 + (i%4)*0.1) for i in range(24)])
+_lock = box(0.1, 0.03, 0.12, at=(0, 0.29, 0.4)) | bevel(all, 0.006, segs=2) | cut(cyl(0.01, 0.1, segs=16, axis=y, at=(0,0.3,0.38)))
+_handles = arc_tube(center=(0,0,0.32), rx=0.07, rz=0.05, start=-180, end=0, r=0.01) | rot(0,0,90)
+kovani = union(_bands + [_rivets, _lock, _handles | move(0.51,0,0), _handles | move(-0.51,0,0)]) | mat("zelezo", color=(0.3,0.3,0.32), metallic=0.85, roughness=0.5)
+# --- UV pro textury (LSCM)
+truhla = truhla | unwrap()
+kovani = kovani | unwrap()

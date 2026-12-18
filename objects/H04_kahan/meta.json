@@ -1,0 +1,19 @@
+{
+ "id": "H04_kahan",
+ "name": "Lihový kahan, trojnožka se síťkou a kádinka",
+ "category": "Laboratoř",
+ "description": "Lihový kahan, trojnožka se síťkou a kádinka.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.197,
+  0.305,
+  0.178
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

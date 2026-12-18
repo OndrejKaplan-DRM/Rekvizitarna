@@ -1,0 +1,4 @@
+lev_stub_f = lev_stub_f | move(0, -0.055, 0)
+lev_stub_b = lev_stub_b | move(0, -0.055, 0)
+lev_arm_f = lev_arm_f | move(0, -0.055, 0)
+lev_arm_b = lev_arm_b | move(0, -0.055, 0)

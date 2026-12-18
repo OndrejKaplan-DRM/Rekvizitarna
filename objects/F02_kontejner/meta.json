@@ -1,0 +1,19 @@
+{
+ "id": "F02_kontejner",
+ "name": "Kovová přepravní bedna s žebry a úchyty",
+ "category": "Průmysl a sci-fi",
+ "description": "Kovová přepravní bedna s žebry a úchyty.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.344,
+  0.72,
+  0.86
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

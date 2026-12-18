@@ -1,0 +1,19 @@
+{
+ "id": "J05_lavicka",
+ "name": "Parková lavička s litinovými bočnicemi a laťkami",
+ "category": "Město a ulice",
+ "description": "Parková lavička s litinovými bočnicemi a laťkami.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.8,
+  0.949,
+  0.668
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

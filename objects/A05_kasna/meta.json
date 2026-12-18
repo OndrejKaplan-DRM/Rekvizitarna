@@ -1,0 +1,22 @@
+{
+  "id": "A05_kasna",
+  "name": "Gotická kašna",
+  "category": "Gotická architektura",
+  "description": "Osmiboká kamenná nádrž s kružbami, nárožní sloupky, dřík s listovými hlavicemi, dvě mísy s chrliči a fiála s kraby. Voda teče ze čtyř chrličů každé mísy.",
+  "inspiration": {
+    "kind": "inspirováno",
+    "note": "Typ pozdně gotické městské kašny (např. Kamenná kašna v Kutné Hoře, 1495: mnohoboká nádrž s kružbami). Konkrétní předlohu jsem nekopírovala; rozměry, kružby i fiála jsou vlastní návrh."
+  },
+  "size_m": [3.6, 3.42, 3.6],
+  "dynamic": true,
+  "behaviors": [
+    {"type": "uvScroll", "material": "water_jet", "speed": [0, -1.6]},
+    {"type": "uvScroll", "material": "water_surface", "speed": [0.03, 0.015]}
+  ],
+  "states": [
+    {"id": "voda", "name": "Voda teče", "show": ["w_"]},
+    {"id": "sucho", "name": "Bez vody", "hide": ["w_"]}
+  ],
+  "motion": "Voda: posun textury proudů dolů (1,6 m/s) a pomalé vlnění hladin. Kámen je statický.",
+  "joints": []
+}

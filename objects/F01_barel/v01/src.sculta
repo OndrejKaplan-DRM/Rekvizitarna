@@ -1,0 +1,6 @@
+# Ocelový barel 200 l
+barel = cyl(0.29, 0.88, segs=24, z0=0) | add(cyl(0.3, 0.025, segs=24, at=[(0,0,0.3),(0,0,0.6)]))
+  | add(cyl(0.035, 0.02, segs=8, at=(0.17,0,0.89)))
+  | mat("barva_cervena", color=(0.7,0.15,0.1), metallic=0.6, roughness=0.5)
+# --- UV pro textury (LSCM)
+barel = barel | unwrap()

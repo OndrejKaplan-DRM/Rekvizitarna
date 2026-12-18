@@ -1,0 +1,15 @@
+# Šestiboká rakev s víkem a kováním
+_shape = [(-1.0,-0.2),(0.55,-0.32),(1.0,-0.24),(1.0,0.24),(0.55,0.32),(-1.0,0.2)]
+rakev = extrude2d(_shape, 0, 0.45) | bevel(sharp, 0.01, segs=2) | mat("drevo_tmave", color=(0.3,0.18,0.11), roughness=0.7)
+viko = extrude2d([(-1.02,-0.21),(0.55,-0.335),(1.02,-0.25),(1.02,0.25),(0.55,0.335),(-1.02,0.21)], 0.45, 0.52) | bevel(top_rim, 0.02, segs=3)
+  | add(extrude2d([(-0.9,-0.12),(0.5,-0.22),(0.9,-0.16),(0.9,0.16),(0.5,0.22),(-0.9,0.12)], 0.52, 0.56) | bevel(top_rim, 0.015, segs=2))
+  | mat("drevo_tmave2", color=(0.3,0.18,0.11), roughness=0.7)
+_u = arc_tube(center=(0,0,0), rx=0.08, rz=0.05, start=-180, end=0, r=0.012)
+uchyty = [_u | move(-0.5,-0.24,0.28), _u | move(0.3,-0.33,0.28), _u | move(-0.5,0.24,0.28), _u | move(0.3,0.33,0.28)]
+  | mat("mosaz", color=(0.7,0.55,0.25), metallic=0.8, roughness=0.4)
+krizek = box(0.3, 0.04, 0.008, at=(0.25, 0, 0.564)) | add(box(0.04, 0.16, 0.008, at=(0.33, 0, 0.564))) | mat("mosaz2", color=(0.7,0.55,0.25), metallic=0.8, roughness=0.4)
+# --- UV pro textury (LSCM)
+rakev = rakev | unwrap()
+viko = viko | unwrap()
+uchyty = uchyty | unwrap()
+krizek = krizek | unwrap()

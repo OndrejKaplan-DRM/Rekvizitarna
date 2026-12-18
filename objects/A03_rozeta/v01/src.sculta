@@ -1,0 +1,13 @@
+# Kružbové okno – rozeta s osmi okny a kruhy
+_ring = pipe(1.5, 1.3, 0.25, segs=64)
+_disc = cyl(1.32, 0.18, segs=64)
+_holes = cyl(0.32, 1, segs=32, at=[(0.82*cos(2*pi*i/8), 0.82*sin(2*pi*i/8), 0) for i in range(8)])
+_small = cyl(0.11, 1, segs=24, at=[(1.12*cos(2*pi*(i+0.5)/8), 1.12*sin(2*pi*(i+0.5)/8), 0) for i in range(8)])
+_eye = cyl(0.26, 1, segs=32)
+_boss = torus(0.33, 0.06, segs=32, rings=12)
+rozeta = _disc | cut(_holes) | cut(_small) | cut(_eye) | add(_ring) | add(_boss)
+  | add(torus(0.36, 0.045, segs=32, rings=10, at=[(0.82*cos(2*pi*i/8), 0.82*sin(2*pi*i/8), 0) for i in range(8)]))
+  | rot(90, 0, 0) | move(0, 0, 1.6)
+  | mat("piskovec", color=(0.72,0.66,0.55), roughness=0.85)
+# --- UV pro textury (LSCM)
+rozeta = rozeta | unwrap()

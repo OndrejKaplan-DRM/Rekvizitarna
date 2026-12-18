@@ -1,0 +1,7 @@
+# Kazety s vyvýšeným polem (uzel leaf): lichoběžníkový profil, sedí v kapsách křídla, líc 3 mm pod lícem křídla.
+def rect(w, h) = [(-w/2, -h/2), (w/2, -h/2), (w/2, h/2), (-w/2, h/2)]
+_p = loft([(0, rect(0.656, 0.716)), (0.0035, rect(0.58, 0.64)), (0.0045, rect(0.58, 0.64))])
+_front = _p | rot(-90, 0, 0)
+_back = _p | rot(90, 0, 0)
+part = [_front | move(0.45, 0.0139, 0.56), _front | move(0.45, 0.0139, 1.50), _back | move(0.45, -0.0139, 0.56), _back | move(0.45, -0.0139, 1.50)]
+  | smooth(30)

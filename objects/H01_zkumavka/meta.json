@@ -1,0 +1,19 @@
+{
+ "id": "H01_zkumavka",
+ "name": "Zkumavka s roztokem",
+ "category": "Laboratoř",
+ "description": "Zkumavka s roztokem.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.022,
+  0.155,
+  0.022
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

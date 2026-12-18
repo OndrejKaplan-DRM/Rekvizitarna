@@ -1,0 +1,13 @@
+# Stupeň pod kašnou a zvednutí všech dílů na něj (jako poslední krok hi i lo).
+step = revolve(P_STEP, segs=8) | rot(0, 0, 22.5)
+basin = basin | move(0, 0, 0.15)
+column = column | move(0, 0, 0.15)
+bowl1 = bowl1 | move(0, 0, 0.15)
+shaft2 = shaft2 | move(0, 0, 0.15)
+bowl2 = bowl2 | move(0, 0, 0.15)
+fiala = fiala | move(0, 0, 0.15)
+spouts1 = spouts1 | move(0, 0, 0.15)
+spouts2 = spouts2 | move(0, 0, 0.15)
+colonettes = colonettes | move(0, 0, 0.15)
+kytka = kytka | move(0, 0, 0.15)
+kytka2 = kytka2 | move(0, 0, 0.15)

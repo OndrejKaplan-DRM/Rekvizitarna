@@ -1,0 +1,19 @@
+{
+ "id": "F05_terminal",
+ "name": "Sci-fi terminál s klávesnicí, obrazovkou a kabely",
+ "category": "Průmysl a sci-fi",
+ "description": "Sci-fi terminál s klávesnicí, obrazovkou a kabely.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.64,
+  1.427,
+  1.05
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

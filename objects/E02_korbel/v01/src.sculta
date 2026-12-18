@@ -1,0 +1,8 @@
+# Cínový korbel s víčkem a uchem
+_body = revolve([(0.0,0),(0.05,0),(0.052,0.01),(0.048,0.02),(0.046,0.15),(0.05,0.16),(0.05,0.165),(0.043,0.165),(0.041,0.15),(0.041,0.012),(0.0,0.012)], segs=48)
+_handle = arc_tube(center=(0.05, 0, 0.085), rx=0.035, rz=0.055, start=-80, end=80, r=0.007)
+_lid = revolve([(0.0,0.165),(0.052,0.165),(0.05,0.175),(0.03,0.185),(0.0,0.188)], segs=48)
+_thumb = sphere(0.008, segs=16, rings=8, at=(0.055,0,0.185))
+korbel = union([_body, _handle, _lid, _thumb]) | mat("cin", color=(0.62,0.63,0.62), metallic=0.85, roughness=0.35) | smooth(40)
+# --- UV pro textury (LSCM)
+korbel = korbel | unwrap()

@@ -1,0 +1,19 @@
+{
+ "id": "E05_samovar",
+ "name": "Mosazný samovar s kohoutkem, držadly a ornamenty",
+ "category": "Nádobí a kuchyně",
+ "description": "Mosazný samovar s kohoutkem, držadly a ornamenty.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.552,
+  0.775,
+  0.4
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

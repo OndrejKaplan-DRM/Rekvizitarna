@@ -1,0 +1,15 @@
+# Kotlík na trojnožce s řetězem a ohništěm
+kotlik = revolve([(0.0,0.3),(0.08,0.3),(0.2,0.34),(0.25,0.42),(0.25,0.58),(0.27,0.6),(0.24,0.6),(0.235,0.58),(0.235,0.43),(0.19,0.355),(0.08,0.315),(0.0,0.315)], segs=64)
+  | add(arc_tube(center=(0,0,0.6), rx=0.26, rz=0.22, start=-90, end=90, r=0.008) | rot(0,0,90))
+  | mat("litina", color=(0.15,0.15,0.16), metallic=0.7, roughness=0.6) | smooth(40)
+_legs = [cyl(0.015, 1.5, segs=16) | rot(18, 0, 0) | move(0, 0.23, 0.72) | rot(0, 0, i*120) for i in range(3)]
+trojnozka = union(_legs + [torus(0.03, 0.01, segs=16, rings=8, at=(0,0,1.42))]) | mat("zelezo", color=(0.3,0.3,0.32), metallic=0.85, roughness=0.5)
+retez = [torus(0.025, 0.005, segs=12, rings=6) | rot((i%2)*90, 0, 0) | move(0, 0, 0.84 + i*0.04) for i in range(14)] | mat("zelezo2", color=(0.3,0.3,0.32), metallic=0.85, roughness=0.5)
+kameny = icosphere(0.07, subdiv=1, at=[(0.42*cos(2*pi*i/14), 0.42*sin(2*pi*i/14), 0.03) for i in range(14)]) | mat("kamen", color=(0.5,0.48,0.45), roughness=0.95)
+polena = cyl(0.04, 0.5, segs=12, axis=x, at=(0,0,0.06)) | add(cyl(0.04, 0.5, segs=12, axis=y, at=(0,0,0.12))) | mat("drevo", color=(0.4,0.27,0.16), roughness=0.9)
+# --- UV pro textury (LSCM)
+kotlik = kotlik | unwrap()
+trojnozka = trojnozka | unwrap()
+retez = retez | unwrap()
+kameny = kameny | unwrap()
+polena = polena | unwrap()

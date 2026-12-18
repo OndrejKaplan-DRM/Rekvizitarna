@@ -1,0 +1,16 @@
+# Sci-fi terminál s klávesnicí, obrazovkou a kabely
+_base = box(0.6, 0.5, 0.9, z0=0) | bevel(vertical, 0.04, segs=4) | bevel(top_rim, 0.02, segs=2)
+_desk = box(0.64, 0.42, 0.06, at=(0, 0.06, 0.93)) | bevel(top_rim, 0.01, segs=2)
+_neck = box(0.08, 0.06, 0.2, at=(0, -0.05, 1.0))
+_screen = box(0.62, 0.06, 0.42) | bevel(all, 0.02, segs=3) | rot(-12, 0, 0) | move(0, -0.05, 1.22)
+_keys = box(0.028, 0.028, 0.012, at=[(-0.25 + (i%16)*0.033, -0.05 + (i//16)*0.035, 0.975) for i in range(80)]) | bevel(top_rim, 0.003)
+_greeb = cyl(0.025, 0.03, segs=24, axis=y, at=[(-0.2 + i*0.1, 0.255, 0.3) for i in range(5)])
+_vent = box(0.4, 0.02, 0.012, at=[(0, 0.255, 0.5 + i*0.03) for i in range(8)])
+_cables = [tube([(0.2 + i*0.03, 0.2, 0.05), (0.2 + i*0.03, 0.45, 0.02), (0.2 + i*0.03, 0.8, 0.02)], r=0.012) for i in range(4)]
+skrin = union([_base, _desk, _neck, _screen, _greeb] + _cables) | cut(_vent) | mat("scifi_seda", color=(0.55,0.58,0.62), metallic=0.6, roughness=0.35)
+klavesy = _keys | mat("klavesy", color=(0.12,0.13,0.15), roughness=0.5)
+displej = box(0.54, 0.01, 0.34) | rot(-12, 0, 0) | move(0, -0.082, 1.22) | mat("displej", color=(0.1,0.9,0.6), emissive=(0.1,0.9,0.6), emissive_strength=2)
+# --- UV pro textury (LSCM)
+skrin = skrin | unwrap()
+klavesy = klavesy | unwrap()
+displej = displej | unwrap()

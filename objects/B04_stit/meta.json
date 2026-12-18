@@ -1,0 +1,19 @@
+{
+ "id": "B04_stit",
+ "name": "Kulatý štít s puklicí, obručí a nýty",
+ "category": "Zbraně a výstroj",
+ "description": "Kulatý štít s puklicí, obručí a nýty.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.94,
+  0.12,
+  0.94
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

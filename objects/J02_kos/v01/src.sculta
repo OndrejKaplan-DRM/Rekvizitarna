@@ -1,0 +1,8 @@
+# Perforovaný odpadkový koš na sloupku
+_bin = cyl(0.22, 0.6, segs=48, z0=0.35) | shell(0.008, open_top=true)
+_perf = cyl(0.018, 0.1, segs=12, axis=x, at=[(0.22*cos(2*pi*(i%16)/16), 0.22*sin(2*pi*(i%16)/16), 0.45 + (i//16)*0.08) for i in range(80)])
+kos = _bin | cut(_perf) | add(torus(0.22, 0.01, segs=48, rings=8, at=(0,0,0.95))) | mat("zelena_mesto", color=(0.15,0.35,0.22), metallic=0.6, roughness=0.5)
+sloupek = cyl(0.04, 1.0, segs=24, z0=0) | add(box(0.06, 0.08, 0.06, at=(0,0.05,0.7))) | move(0, -0.26, 0) | mat("seda", color=(0.4,0.4,0.42), metallic=0.6, roughness=0.5)
+# --- UV pro textury (LSCM)
+kos = kos | unwrap()
+sloupek = sloupek | unwrap()

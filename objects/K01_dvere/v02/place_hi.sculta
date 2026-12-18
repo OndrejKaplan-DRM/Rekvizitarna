@@ -1,0 +1,2 @@
+lever_f = lever_f | move(0, -0.055, 0)
+lever_b = lever_b | move(0, -0.055, 0)

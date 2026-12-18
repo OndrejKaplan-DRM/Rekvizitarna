@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-18",
+ "scores": {"Silueta a proporce": 2, "Detail a rytmus": 1, "Materiál a stáří": 1, "Hospodárnost": 1, "Technická čistota": 3, "Pohyb a stavy": 1},
+ "notes": [
+  "Typ kašny je čitelný, ale díly jsou holé primitivy: válce a kužely bez profilace a bez kružeb.",
+  "10 238 △ padlo hlavně do hladkých rotačních ploch po 128 segmentech; silueta tím nezískala nic.",
+  "Bez textur a bez stáří: jednolité barvy, žádná spára, žádná voda."
+ ],
+ "next": ["profily s římsami a zaoblením zjednodušené odchylkou", "reliéf (kružby, spáry, listy) do normálové mapy", "materiál se stářím podle AO a hran"]
+}

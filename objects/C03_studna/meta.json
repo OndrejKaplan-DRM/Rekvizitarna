@@ -1,0 +1,19 @@
+{
+ "id": "C03_studna",
+ "name": "Studna s rumpálem a stříškou",
+ "category": "Vesnice a hospodářství",
+ "description": "Studna s rumpálem a stříškou.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  1.775,
+  2.55,
+  1.5
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

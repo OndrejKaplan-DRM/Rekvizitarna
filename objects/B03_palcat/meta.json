@@ -1,0 +1,19 @@
+{
+ "id": "B03_palcat",
+ "name": "Palcát s hroty",
+ "category": "Zbraně a výstroj",
+ "description": "Palcát s hroty.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.176,
+  0.76,
+  0.176
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "K01_dvere",
+ "iteration": 2,
+ "budget_tris": 1200,
+ "sources": {
+  "hi": ["gen/params_hi.sculta", "parts.sculta", "detail.sculta", "place.sculta", "place_hi.sculta"],
+  "lo": ["gen/params_lo.sculta", "parts.sculta", "place.sculta", "place_lo.sculta"]
+ },
+ "bake": {
+  "size": 2048, "supersample": 2, "smooth_angle": 40, "uv_margin": 0.003, "ao_samples": 32, "ao_distance": 0.25,
+  "bevel": 0.0012, "cage": 0.004, "dist": 0.012, "cull_hidden": true, "ground_y": 0.0,
+  "pair": {"lev_stub_f": "lever_f", "lev_arm_f": "lever_f", "lev_stub_b": "lever_b", "lev_arm_b": "lever_b"},
+  "part": {
+   "core": {"cage": 0.003, "dist": 0.014},
+   "casF_L": {"cage": 0.004, "dist": 0.01}, "casF_R": {"cage": 0.004, "dist": 0.01}, "casF_H": {"cage": 0.004, "dist": 0.01},
+   "casB_L": {"cage": 0.004, "dist": 0.01}, "casB_R": {"cage": 0.004, "dist": 0.01}, "casB_H": {"cage": 0.004, "dist": 0.01},
+   "lev_stub_f": {"cage": 0.004, "dist": 0.012}, "lev_arm_f": {"cage": 0.006, "dist": 0.02},
+   "lev_stub_b": {"cage": 0.004, "dist": 0.012}, "lev_arm_b": {"cage": 0.006, "dist": 0.02},
+   "ros_f": {"cage": 0.003, "dist": 0.01}, "ros_b": {"cage": 0.003, "dist": 0.01},
+   "key_f": {"cage": 0.003, "dist": 0.012}, "key_b": {"cage": 0.003, "dist": 0.012}
+  }
+ },
+ "groups": [
+  {"name": "zarubn", "parts": ["jambL", "jambR", "head", "stopL", "stopR", "stopH", "casF_L", "casF_R", "casF_H", "casB_L", "casB_R", "casB_H"]},
+  {"name": "kridlo", "parts": ["core", "stileL", "stileR", "railT", "railB", "ros_f", "ros_b", "key_f", "key_b"], "pivot": [-0.403, 0, 0.090]},
+  {"name": "klika", "parts": ["lev_stub_f", "lev_arm_f", "lev_stub_b", "lev_arm_b"], "pivot": [0.335, 1.05, 0.055], "parent": "kridlo"}
+ ],
+ "grain": {"default": [0, 1, 0], "railT": [1, 0, 0], "railB": [1, 0, 0], "head": [1, 0, 0], "stopH": [1, 0, 0], "casF_H": [1, 0, 0], "casB_H": [1, 0, 0]},
+ "metal_parts": ["ros_f", "ros_b", "key_f", "key_b", "lev_stub_f", "lev_arm_f", "lev_stub_b", "lev_arm_b"],
+ "skins": [
+  {"id": "dub", "name": "Dub přírodní, kartáčovaná mosaz", "material": "wood", "metal": "brass", "opt": {"wood": "oak"}, "metal_opt": {"aged": 0.0}},
+  {"id": "salvej", "name": "Šalvějová barva, stará mosaz", "material": "paint", "metal": "brass", "opt": {"color": [0.60, 0.64, 0.56], "wood": "oak"}, "metal_opt": {"aged": 1.0}},
+  {"id": "jasan", "name": "Černý mořený jasan, matná černá", "material": "wood", "metal": "black", "opt": {"wood": "ash_black"}}
+ ]
+}

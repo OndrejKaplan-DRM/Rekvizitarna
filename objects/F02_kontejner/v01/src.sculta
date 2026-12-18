@@ -1,0 +1,11 @@
+# Kovová přepravní bedna s žebry a úchyty
+_box = box(1.2, 0.8, 0.7, z0=0) | bevel(all, 0.02, segs=2)
+_ribs = box(0.04, 0.82, 0.72, at=[(-0.45 + i*0.15, 0, 0.35) for i in range(7)]) | bevel(all, 0.008)
+_corners = box(0.1, 0.1, 0.72, at=[(0.58,0.38,0.35),(-0.58,0.38,0.35),(0.58,-0.38,0.35),(-0.58,-0.38,0.35)]) | bevel(vertical, 0.015, segs=2)
+_handles = arc_tube(center=(0.6,0,0.45), rx=0.06, rz=0.1, start=-90, end=90, r=0.012)
+_latches = box(0.08, 0.02, 0.1, at=[(-0.3,0.41,0.62),(0.3,0.41,0.62)]) | bevel(all, 0.005, segs=2)
+kontejner = union([_box, _ribs, _corners, _latches, _handles, _handles | mirror(x)]) | mat("vojenska_zelena", color=(0.3,0.36,0.24), metallic=0.5, roughness=0.6)
+napis = text3d("K-17", height=0.12, depth=0.01) | rot(90,0,0) | move(-0.18, -0.41, 0.3) | mat("barva_bila", color=(0.9,0.9,0.85), roughness=0.6)
+# --- UV pro textury (LSCM)
+kontejner = kontejner | unwrap()
+napis = napis | unwrap()

@@ -1,0 +1,19 @@
+{
+ "id": "G02_sroub",
+ "name": "Šroub se šestihrannou hlavou a závitem, s podložkou",
+ "category": "Strojní díly",
+ "description": "Šroub se šestihrannou hlavou a závitem, s podložkou.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.044,
+  0.077,
+  0.044
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

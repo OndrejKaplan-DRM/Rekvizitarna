@@ -1,0 +1,19 @@
+{
+ "id": "I03_rakev",
+ "name": "Šestiboká rakev s víkem a kováním",
+ "category": "Hřbitov a podzemí",
+ "description": "Šestiboká rakev s víkem a kováním.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  2.04,
+  0.568,
+  0.684
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

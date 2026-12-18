@@ -1,0 +1,17 @@
+# Gotická kašna v02 – díly společné detailnímu (hi) i úspornému (lo) modelu.
+# Osa Z nahoru, předek k -Y, metry. Profily a počty segmentů dodá params_*.sculta.
+basin  = revolve(P_BASIN, segs=8) | rot(0, 0, 22.5)
+column = revolve(P_COL, segs=8) | rot(0, 0, 22.5)
+bowl1  = revolve(P_B1, segs=S_B1)
+shaft2 = revolve(P_SH2, segs=8) | rot(0, 0, 22.5)
+bowl2  = revolve(P_B2, segs=S_B2)
+fiala  = revolve(P_FIA, segs=8) | rot(0, 0, 22.5)
+# kytka na vrcholu: dvě překřížená ramena jako samostatné díly (sjednocení by stálo 88 △)
+kytka  = box(0.16, 0.016, 0.018) | move(0, 0, 3.235) | rot(0, 0, 22.5)
+kytka2 = kytka | rot(0, 0, 90)
+_coln = cyl(0.035, 0.60, segs=S_COLN, z0=0.185) | rot(0, 0, 30) | move(1.55, 0, 0)
+colonettes = union([_coln | rot(0, 0, 22.5 + k * 45) for k in range(8)])
+_sp1 = cyl(0.032, 0.16, segs=4, axis=x) | rot(45, 0, 0) | move(0.90, 0, 1.785)
+spouts1 = union([_sp1 | rot(0, 0, 45 + k * 90) for k in range(4)])
+_sp2 = cyl(0.019, 0.12, segs=4, axis=x) | rot(45, 0, 0) | move(0.47, 0, 2.368)
+spouts2 = union([_sp2 | rot(0, 0, 45 + k * 90) for k in range(4)])

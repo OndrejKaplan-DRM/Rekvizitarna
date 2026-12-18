@@ -1,0 +1,19 @@
+{
+ "id": "G03_lozisko",
+ "name": "Kuličkové ložisko 6205",
+ "category": "Strojní díly",
+ "description": "Kuličkové ložisko 6205.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.052,
+  0.015,
+  0.052
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

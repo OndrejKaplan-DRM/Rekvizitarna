@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-13",
+ "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+ "tris": 4658,
+ "verts": 4295,
+ "draws": 3,
+ "skins": [
+  {
+   "id": "v1",
+   "name": "Barvy materiálů (bez textur)",
+   "swatch": "#9c7448",
+   "tiers": {
+    "one": {
+     "url": "/_blob/0b99e2d5b21980d4a1efee0390b71b74",
+     "bytes": 140288,
+     "gzip": null,
+     "gpu_textures": 0,
+     "gpu_geometry": 193336,
+     "cpu_decoded": 0
+    }
+   }
+  }
+ ],
+ "work": {
+  "minutes": 2,
+  "estimate": true,
+  "runs": 1,
+  "build_s": 0.25,
+  "source_chars": 941,
+  "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+ }
+}

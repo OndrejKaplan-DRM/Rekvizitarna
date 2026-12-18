@@ -1,0 +1,11 @@
+# Erlenmeyerova baňka 250 ml se zátkou
+sklo = revolve([(0.0,0),(0.04,0),(0.043,0.004),(0.042,0.012),(0.016,0.11),(0.016,0.14),(0.019,0.142),(0.019,0.146),(0.014,0.146),(0.014,0.11),(0.039,0.012),(0.0385,0.004),(0.0,0.003)], segs=48)
+  | mat("sklo", color=(0.85,0.95,1.0), alpha=0.35, roughness=0.05)
+roztok = revolve([(0.0,0.004),(0.0385,0.005),(0.039,0.012),(0.028,0.05),(0.0,0.05)], segs=48) | mat("roztok", color=(0.85,0.3,0.6), alpha=0.75, roughness=0.1)
+zatka = cone(0.0135, 0.016, 0.025, segs=32, z0=0.13) | mat("pryz", color=(0.2,0.2,0.2), roughness=0.8)
+stupnice = box(0.002, 0.012, 0.0005, at=[(0.0, 0.0, 0.03 + i*0.012) for i in range(5)]) | rot(0, 0, 0) | move(0.0335, 0, 0) | mat("smalt", color=(1,1,1), roughness=0.5)
+# --- UV pro textury (LSCM)
+sklo = sklo | unwrap()
+roztok = roztok | unwrap()
+zatka = zatka | unwrap()
+stupnice = stupnice | unwrap()

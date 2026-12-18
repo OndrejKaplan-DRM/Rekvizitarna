@@ -1,0 +1,12 @@
+# Palcát s hroty
+def sp(t, p) = (0.09*sin(t)*cos(p), 0.09*sin(t)*sin(p), 0.09*cos(t))
+_ball = icosphere(0.08, subdiv=3)
+_dirs = [sp(pi*(0.2 + 0.6*(i//8)/2), 2*pi*(i%8)/8 + (i//8)*0.4) for i in range(24)]
+_spikes = [cone(0.022, 0.0, 0.07, segs=12) | rot(0, 0, 0) | move(0, 0, 0.06) | rot(0, (0.2 + 0.6*(i//8)/2)*180, (2*pi*(i%8)/8 + (i//8)*0.4)*180/pi) for i in range(24)]
+_top = cone(0.025, 0.0, 0.09, segs=12, z0=0.07)
+hlavice = _ball | add(_spikes) | add(_top) | move(0, 0, 0.6) | mat("zelezo", color=(0.35,0.35,0.37), metallic=0.85, roughness=0.5)
+rukojet = cyl(0.018, 0.62, segs=24, z0=0) | add(cyl(0.024, 0.03, segs=24, at=[(0,0,0.02),(0,0,0.18),(0,0,0.52)]))
+  | mat("kuze", color=(0.3,0.18,0.1), roughness=0.9)
+# --- UV pro textury (LSCM)
+hlavice = hlavice | unwrap()
+rukojet = rukojet | unwrap()

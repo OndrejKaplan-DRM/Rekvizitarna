@@ -1,0 +1,10 @@
+# Křídlo a kování do zárubně: líc křídla v rovině líce zdi (y = -0.075), spára u podlahy 8 mm.
+core = core | move(0, -0.055, 0)
+stileL = stileL | move(0, -0.055, 0)
+stileR = stileR | move(0, -0.055, 0)
+railT = railT | move(0, -0.055, 0)
+railB = railB | move(0, -0.055, 0)
+ros_f = ros_f | move(0, -0.055, 0)
+ros_b = ros_b | move(0, -0.055, 0)
+key_f = key_f | move(0, -0.055, 0)
+key_b = key_b | move(0, -0.055, 0)

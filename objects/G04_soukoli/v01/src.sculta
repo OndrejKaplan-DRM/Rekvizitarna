@@ -1,0 +1,15 @@
+# Trojité čelní soukolí na desce
+units("mm")
+m = 2
+_hole = cyl(3, 20)
+deska = box(170, 90, 6, at=(36, 0, -4)) | bevel(vertical, 4, segs=3) | cut(cyl(3, 20, segs=24), at=[(-35,-35,0),(-35,35,0),(110,-35,0),(110,35,0)]) | mat("hlinik", color=(0.78,0.8,0.82), metallic=0.85, roughness=0.35)
+pastorek = gear(14, module=m, h=10, bore=4, z0=0) | mat("ocel", color=(0.62,0.68,0.76), metallic=0.9, roughness=0.25)
+kolo = gear(28, module=m, h=10, bore=5, z0=0) | cut(_hole, at=[(16*cos(2*pi*i/6), 16*sin(2*pi*i/6), 5) for i in range(6)]) | rot(0, 0, 180/28) | move(42, 0, 0) | mat("mosaz", color=(0.82,0.66,0.28), metallic=0.88, roughness=0.28)
+kolo2 = gear(21, module=m, h=10, bore=4, z0=0) | move(42 + 49, 0, 0) | mat("ocel2", color=(0.55,0.6,0.68), metallic=0.9, roughness=0.3)
+osy = cyl(4, 24, segs=32, at=[(0,0,6),(42,0,6),(91,0,6)]) | mat("ocel3", color=(0.5,0.52,0.55), metallic=0.9, roughness=0.3)
+# --- UV pro textury (LSCM)
+deska = deska | unwrap()
+pastorek = pastorek | unwrap()
+kolo = kolo | unwrap()
+kolo2 = kolo2 | unwrap()
+osy = osy | unwrap()

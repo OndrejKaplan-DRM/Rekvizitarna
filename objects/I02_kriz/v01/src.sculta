@@ -1,0 +1,9 @@
+# Keltský kříž s kruhem a podstavcem
+_v = box(0.16, 0.12, 1.6, z0=0.3)
+_h = box(0.9, 0.12, 0.16, at=(0,0,1.4))
+_ring = pipe(0.3, 0.24, 0.1, segs=48, axis=y, at=(0,0,1.4))
+_base = box(0.5, 0.35, 0.3, z0=0) | bevel(top_rim, 0.05, segs=2)
+_boss = sphere(0.05, segs=16, rings=8, at=[(0,-0.06,1.4),(0,-0.06,1.05),(0.3,-0.06,1.4),(-0.3,-0.06,1.4),(0,-0.06,1.75)])
+kriz = union([_v, _h, _ring, _base, _boss]) | bevel(sharp, 0.008) | mat("kamen_mech", color=(0.45,0.48,0.42), roughness=0.95)
+# --- UV pro textury (LSCM)
+kriz = kriz | unwrap()

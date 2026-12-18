@@ -1,0 +1,19 @@
+{
+ "id": "C02_sud",
+ "name": "Sud s obručemi",
+ "category": "Vesnice a hospodářství",
+ "description": "Sud s obručemi.",
+ "inspiration": {
+  "kind": "vlastní nápad",
+  "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+ },
+ "size_m": [
+  0.61,
+  0.8,
+  0.61
+ ],
+ "dynamic": false,
+ "motion": "Statický předmět.",
+ "states": [],
+ "joints": []
+}

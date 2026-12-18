@@ -1,0 +1,10 @@
+# Gotický sloup osmiboký s patkou a hlavicí
+_base = box(0.7, 0.7, 0.2, z0=0) | bevel(top_rim, 0.03)
+_plinth = cyl(0.3, 0.15, segs=8, z0=0.2)
+_shaft = cyl(0.22, 2.6, segs=8, z0=0.35)
+_rings = cyl(0.25, 0.06, segs=8, at=[(0,0,0.38), (0,0,2.9)])
+_cap = cone(0.22, 0.38, 0.3, segs=8) | align_z0(2.93)
+_abacus = box(0.8, 0.8, 0.12, z0=3.2) | bevel(all, 0.02)
+sloup = union([_base, _plinth, _shaft, _rings, _cap, _abacus]) | mat("piskovec", color=(0.72,0.66,0.55), roughness=0.85)
+# --- UV pro textury (LSCM)
+sloup = sloup | unwrap()
