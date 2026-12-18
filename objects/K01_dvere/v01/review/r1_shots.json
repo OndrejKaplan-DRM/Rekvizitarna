@@ -1,0 +1,33 @@
+{
+ "shots": [
+  {
+   "name": "predek",
+   "file": "objects/K01_dvere/v01/review/r1_predek.jpg",
+   "calls": 9,
+   "tris": 1364,
+   "ms": 538
+  },
+  {
+   "name": "zezadu",
+   "file": "objects/K01_dvere/v01/review/r1_zezadu.jpg",
+   "calls": 9,
+   "tris": 1364,
+   "ms": 519
+  },
+  {
+   "name": "hlina",
+   "file": "objects/K01_dvere/v01/review/r1_hlina.jpg",
+   "calls": 9,
+   "tris": 1364,
+   "ms": 463
+  },
+  {
+   "name": "drat",
+   "file": "objects/K01_dvere/v01/review/r1_drat.jpg",
+   "calls": 9,
+   "tris": 100,
+   "ms": 371
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,68 @@
+{
+ "shots": [
+  {
+   "name": "predek",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_predek.jpg",
+   "calls": 7,
+   "tris": 859,
+   "ms": 1102
+  },
+  {
+   "name": "zezadu",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_zezadu.jpg",
+   "calls": 7,
+   "tris": 859,
+   "ms": 685
+  },
+  {
+   "name": "lamely_svetlo",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_lamely_svetlo.jpg",
+   "calls": 5,
+   "tris": 751,
+   "ms": 824
+  },
+  {
+   "name": "klika",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_klika.jpg",
+   "calls": 6,
+   "tris": 847,
+   "ms": 558
+  },
+  {
+   "name": "otevreno",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_otevreno.jpg",
+   "calls": 7,
+   "tris": 859,
+   "ms": 648
+  },
+  {
+   "name": "klika_dole",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_klika_dole.jpg",
+   "calls": 6,
+   "tris": 847,
+   "ms": 456
+  },
+  {
+   "name": "hlina",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_hlina.jpg",
+   "calls": 7,
+   "tris": 859,
+   "ms": 430
+  },
+  {
+   "name": "drat",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_drat.jpg",
+   "calls": 7,
+   "tris": 100,
+   "ms": 463
+  },
+  {
+   "name": "spara_a_obložka",
+   "file": "/home/claude/rekvizitarna/objects/K01_dvere/v02/review/r4_spara_a_obložka.jpg",
+   "calls": 5,
+   "tris": 751,
+   "ms": 623
+  }
+ ],
+ "errors": []
+}

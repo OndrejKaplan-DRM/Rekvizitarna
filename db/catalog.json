@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:52:41+01:00",
+ "generated": "2026-12-18T07:12:38+01:00",
  "objects": [
   {
    "id": "A05_kasna",
@@ -106,10 +106,14 @@
        "reliéf (kružby, spáry, listy) do normálové mapy",
        "materiál se stářím podle AO a hran"
       ]
-     }
+     },
+     "sheet": "png/A05_kasna_v01_sheet.jpg",
+     "thumb_big": "png/A05_kasna_v01_big.jpg"
     },
     {
      "v": 2,
+     "date": "2026-12-18",
+     "label": "v2: gotický návrh, profily zjednodušené odchylkou, kružby, sloupky, listy a kraby zapečené do normálové mapy, stáří kamene podle AO a hran, tři vzhledy, tekoucí voda.",
      "tris": 1694,
      "verts": 2299,
      "draws": 3,
@@ -274,7 +278,7 @@
     2.076,
     0.18
    ],
-   "view_dist": 1.7,
+   "view_dist": 3.3,
    "dynamic": true,
    "motion": "Křídlo na pantu s tlumenou pružinou (samozavírač, doraz s odskokem), klika s vratnou pružinou. Otevření: klika dolů, po 0,25 s se křídlo pohne, klika se vrátí.",
    "joints": [
@@ -494,41 +498,53 @@
        "kresba dřeva podle delší strany každého dílu",
        "pohyb s váhou: pružina, tlumení, klika s vratnou pružinou"
       ]
-     }
+     },
+     "sheet": "png/K01_dvere_v01_sheet.jpg",
+     "thumb_big": "png/K01_dvere_v01_big.jpg"
     },
     {
      "v": 2,
-     "tris": 682,
-     "verts": 1346,
+     "date": "2026-12-18",
+     "label": "v2: současné lamelové dveře, skryté závěsy, kování na rozetách; pant s tlumenou pružinou a klika s vratnou pružinou; kresba dřeva podle delší strany každého dílu; tři vzhledy.",
+     "tris": 759,
+     "verts": 1019,
      "draws": 3,
      "tris_by_material": {
-      "dub": 682
+      "dub": 759
      },
-     "atlas": 1024,
-     "texel_mm": 4.41,
-     "coverage": 0.407,
+     "atlas": 2048,
+     "texel_mm": 1.75,
+     "coverage": 0.643,
      "skins": [
       {
        "id": "dub",
        "name": "Dub přírodní, kartáčovaná mosaz",
-       "swatch": "#ab8961",
-       "compose_s": 1.2,
+       "swatch": "#ac8962",
+       "compose_s": 7.9,
        "tiers": {
+        "hi": {
+         "bytes": 332428,
+         "gzip": 283074,
+         "gpu_textures": 67108863,
+         "gpu_geometry": 53466,
+         "cpu_decoded": 50331648,
+         "url": "/_blob/7863399fb231206ee6e263707d49f157"
+        },
         "mid": {
-         "bytes": 209892,
-         "gzip": 152879,
+         "bytes": 148020,
+         "gzip": 105659,
          "gpu_textures": 16777215,
-         "gpu_geometry": 68700,
+         "gpu_geometry": 53466,
          "cpu_decoded": 12582912,
-         "url": "K01_dvere_v02_dub_mid.glb"
+         "url": "/_blob/748aaa973c7fee00cf7f256c26954b99"
         },
         "low": {
-         "bytes": 123752,
-         "gzip": 66932,
+         "bytes": 90704,
+         "gzip": 49254,
          "gpu_textures": 4194303,
-         "gpu_geometry": 68700,
+         "gpu_geometry": 53466,
          "cpu_decoded": 3145728,
-         "url": "K01_dvere_v02_dub_low.glb"
+         "url": "/_blob/d6d06394a7f42e969445c69ccc3f902e"
         }
        }
       },
@@ -536,61 +552,104 @@
        "id": "salvej",
        "name": "Šalvějová barva, stará mosaz",
        "swatch": "#8f9986",
-       "compose_s": 1.8,
+       "compose_s": 8.4,
        "tiers": {
+        "hi": {
+         "bytes": 274636,
+         "gzip": 226986,
+         "gpu_textures": 67108863,
+         "gpu_geometry": 53466,
+         "cpu_decoded": 50331648,
+         "url": "/_blob/bc53a15b40e77ce699f48d56acb28571"
+        },
         "mid": {
-         "bytes": 191176,
-         "gzip": 134037,
+         "bytes": 130628,
+         "gzip": 88558,
          "gpu_textures": 16777215,
-         "gpu_geometry": 68700,
+         "gpu_geometry": 53466,
          "cpu_decoded": 12582912,
-         "url": "K01_dvere_v02_salvej_mid.glb"
+         "url": "/_blob/62ba17bb3ccd77dfff1ab5f826a49470"
         },
         "low": {
-         "bytes": 117160,
-         "gzip": 60478,
+         "bytes": 86572,
+         "gzip": 45451,
          "gpu_textures": 4194303,
-         "gpu_geometry": 68700,
+         "gpu_geometry": 53466,
          "cpu_decoded": 3145728,
-         "url": "K01_dvere_v02_salvej_low.glb"
+         "url": "/_blob/345de4e117f427e916e36836e91c5e63"
         }
        }
       },
       {
        "id": "jasan",
        "name": "Černý mořený jasan, matná černá",
-       "swatch": "#11100f",
-       "compose_s": 1.1,
+       "swatch": "#121110",
+       "compose_s": 6.9,
        "tiers": {
+        "hi": {
+         "bytes": 270288,
+         "gzip": 222552,
+         "gpu_textures": 67108863,
+         "gpu_geometry": 53466,
+         "cpu_decoded": 50331648,
+         "url": "/_blob/fa857eec4aa80ab2a44987803708fc6c"
+        },
         "mid": {
-         "bytes": 182984,
-         "gzip": 125852,
+         "bytes": 126000,
+         "gzip": 83437,
          "gpu_textures": 16777215,
-         "gpu_geometry": 68700,
+         "gpu_geometry": 53466,
          "cpu_decoded": 12582912,
-         "url": "K01_dvere_v02_jasan_mid.glb"
+         "url": "/_blob/65d11864b826d056458194890fbf25f3"
         },
         "low": {
-         "bytes": 112984,
-         "gzip": 56343,
+         "bytes": 83184,
+         "gzip": 41996,
          "gpu_textures": 4194303,
-         "gpu_geometry": 68700,
+         "gpu_geometry": 53466,
          "cpu_decoded": 3145728,
-         "url": "K01_dvere_v02_jasan_low.glb"
+         "url": "/_blob/ac811cfd57b1034a26fdb0957c437320"
         }
        }
       }
      ],
      "work": {
-      "minutes": 0,
-      "runs": 2,
+      "minutes": 47,
+      "runs": 8,
       "source_chars": 6247,
-      "build_s": 11.3,
+      "build_s": 969.8000000000001,
       "steps": {
-       "vzhledy": 5.6,
-       "snímky": 5.7
+       "model": 0.0,
+       "sculta": 1.1,
+       "zapékání": 889.5,
+       "vzhledy": 57.8,
+       "snímky": 21.2
       },
-      "note": ""
+      "note": "návrh dveří (rozměry 80/197, lamely, zárubeň, kování), 3 opravy ve Scultě (mirror dělá dvojici, makra pro zadní stranu, souběžné plochy lamel), kritika r2–r5: hladké stínování po dílech, kulisa zdi, rámování snímků, kresba dubu"
+     },
+     "critique": {
+      "date": "2026-12-18",
+      "sheet": "review/r5_sheet.jpg",
+      "scores": {
+       "Silueta a proporce": 4,
+       "Detail a rytmus": 4,
+       "Materiál a stáří": 3,
+       "Hospodárnost": 5,
+       "Technická čistota": 3,
+       "Pohyb a stavy": 4
+      },
+      "notes": [
+       "Současné bezfalcové dveře 80/197 v obložkové zárubni 150 mm: 33 půlkulatých lamel na obou stranách, klidný rámeček, obložky s pokosem a stínovou drážkou, kování na rozetách, skryté závěsy. Kulisa zdi ukazuje osazení.",
+       "759 △ v rozpočtu 1 200: lamely 400 △ (kvůli siluetě a stínu kliky na lamelách), všechno ostatní ploché je v normálové mapě. Tři volání kreslení: zárubeň, křídlo, klika.",
+       "Pohyb má váhu: křídlo na pantu s tlumenou pružinou a odskokem na dorazu, klika s vratnou pružinou; akce otevřít, zavřít, zabouchnout, pootevřít a tři stavy.",
+       "Kresba dubu je z běžné vzdálenosti slabá (radiální řez na lamelách vypadá skoro jednolitě); stopy používání jen u šalvějové barvy (ohmatání u kliky, odřeniny dole).",
+       "Rozety a štítek mají jen 12 stěn: zblízka hranatá silueta a hrbolatý odlesk mosazi; konec páky je osmiboký."
+      ],
+      "next": [
+       "rozety a štítek 16 stěn s hladkým stínováním, konec páky zaoblit i v siluetě",
+       "výraznější kresba dubu na rámečku (tangenciální řez) a stopy používání u všech vzhledů",
+       "spára na straně závěsu, aby skryté závěsy měly kde být"
+      ]
      },
      "sheet": "png/K01_dvere_v02_sheet.jpg",
      "thumb_big": "png/K01_dvere_v02_big.jpg"

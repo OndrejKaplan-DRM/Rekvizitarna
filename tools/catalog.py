@@ -31,8 +31,12 @@ def work_summary(it_dir, src_chars):
             runs += r.get('runs', 0)
             continue
         runs += 1
-        build_s = r.get('s', 0)
-        steps = {}
+        full = 'bake' in r.get('steps', [])
+        if full or not steps:
+            build_s = r.get('s', 0)
+            steps = {}
+        else:
+            build_s += r.get('s', 0)
         for x in r.get('log', []):
             cmd = x['cmd']
             k = next((n for key, n in (('bl_bake', 'zapékání'), ('compose', 'vzhledy'), ('review', 'snímky'),

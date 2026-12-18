@@ -1,0 +1,4 @@
+[{"name": "predek_3-4", "yaw": 0.5, "pitch": 0.16, "dist": 2.3},
+ {"name": "zezadu", "yaw": -2.4, "pitch": 0.3, "dist": 2.4},
+ {"name": "hlina_predek", "yaw": 0.5, "pitch": 0.16, "dist": 2.3, "clay": true},
+ {"name": "drat", "yaw": 0.5, "pitch": 0.16, "dist": 2.3, "wire": true}]

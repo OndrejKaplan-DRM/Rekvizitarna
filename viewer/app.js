@@ -186,6 +186,7 @@ function renderCard() {
     row('Délka zdrojů', w.source_chars ? `${nf(w.source_chars)} znaků` : '–'),
     row('Sestavení (stroj)', w.build_s != null ? `${nf(w.build_s, 1)} s${w.steps ? ' (' + Object.entries(w.steps).map(([k, x]) => `${k} ${nf(x, 1)} s`).join(', ') + ')' : ''}` : '–', false)),
     ...(w.note ? [h('p', { class: 'note' }, w.note)] : []));
+  c.append(h('p', { class: 'note' }, h('a', { href: `https://github.com/OndrejKaplan-DRM/Rekvizitarna/tree/main/objects/${o.id}/v${String(it.v).padStart(2, '0')}`, target: '_blank', style: 'color:var(--acc2)' }, 'Zdroje této iterace na GitHubu')));
   const ins = o.inspiration || {};
   c.append(h('h3', {}, 'Odkud'), h('p', { class: 'note' }, h('b', {}, (ins.kind || 'vlastní nápad') + '. '), ins.note || ''));
   c.append(h('h3', {}, 'Pohyb a stavy'), h('p', { class: 'note' }, h('b', {}, o.dynamic ? 'Dynamický. ' : 'Statický. '), o.motion || 'Nehýbe se.'));

@@ -30,9 +30,10 @@ for it in sorted(glob.glob(os.path.join(ROOT, 'objects', '*', 'v[0-9][0-9]'))):
     check(c['model']['tris'] <= r.get('budget_tris', 10 ** 9), f"{name}: {c['model']['tris']} △ nad rozpočet {r.get('budget_tris')}")
     check(c['coverage'] >= 0.55, f"{name}: pokrytí UV {c['coverage']} < 0,55")
     check(all(set(s['tiers']) >= {'mid', 'low'} for s in c['skins'].values()), f'{name}: chybí stupeň mid nebo low')
-    for part, x in b['parts'].items():
-        # stráž: zakrývání ploch nesmí smazat díl skoro celý (stupeň kašny r1: zbylo 16 ze 64 △)
-        check(x['lo_faces'] >= 8, f'{name}: díl {part} má po zakrývání jen {x["lo_faces"]} △')
+    kept = sum(x['lo_faces'] for x in b['parts'].values())
+    # stráž: zakrývání ploch smí ubrat nejvýš polovinu (u kašny r1 smazalo celou horní plochu stupně)
+    check(b['culled_faces'] <= 0.5 * (kept + b['culled_faces']), f"{name}: zakrývání smazalo {b['culled_faces']} z {kept + b['culled_faces']} △")
+    check(all(x['lo_faces'] > 0 for x in b['parts'].values()), f'{name}: některý díl zmizel celý')
     work = [json.loads(l) for l in open(os.path.join(it, 'work.jsonl')) if l.strip()]
     sc = [w['sculta'] for w in work if 'sculta' in w]
     if sc:

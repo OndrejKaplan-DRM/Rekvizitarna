@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-18",
+ "sheet": "review/r5_sheet.jpg",
+ "scores": {"Silueta a proporce": 4, "Detail a rytmus": 4, "Materiál a stáří": 3, "Hospodárnost": 5, "Technická čistota": 3, "Pohyb a stavy": 4},
+ "notes": [
+  "Současné bezfalcové dveře 80/197 v obložkové zárubni 150 mm: 33 půlkulatých lamel na obou stranách, klidný rámeček, obložky s pokosem a stínovou drážkou, kování na rozetách, skryté závěsy. Kulisa zdi ukazuje osazení.",
+  "759 △ v rozpočtu 1 200: lamely 400 △ (kvůli siluetě a stínu kliky na lamelách), všechno ostatní ploché je v normálové mapě. Tři volání kreslení: zárubeň, křídlo, klika.",
+  "Pohyb má váhu: křídlo na pantu s tlumenou pružinou a odskokem na dorazu, klika s vratnou pružinou; akce otevřít, zavřít, zabouchnout, pootevřít a tři stavy.",
+  "Kresba dubu je z běžné vzdálenosti slabá (radiální řez na lamelách vypadá skoro jednolitě); stopy používání jen u šalvějové barvy (ohmatání u kliky, odřeniny dole).",
+  "Rozety a štítek mají jen 12 stěn: zblízka hranatá silueta a hrbolatý odlesk mosazi; konec páky je osmiboký."
+ ],
+ "next": ["rozety a štítek 16 stěn s hladkým stínováním, konec páky zaoblit i v siluetě", "výraznější kresba dubu na rámečku (tangenciální řez) a stopy používání u všech vzhledů", "spára na straně závěsu, aby skryté závěsy měly kde být"]
+}

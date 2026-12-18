@@ -49,7 +49,12 @@ def main():
             continue
         last = shots[-1]
         sh = json.load(open(last))['shots']
-        hero = os.path.join(it, sh[0]['file'])
+        def where(f):
+            for c in (f, os.path.join(ROOT, f), os.path.join(it, f)):
+                if os.path.isabs(c) and os.path.exists(c):
+                    return c
+            return os.path.join(it, f)
+        hero = where(sh[0]['file'])
         sheet = last.replace('_shots.json', '_sheet.jpg')
         base = os.path.join(SITE, 'png', f'{oid}_{v}')
         square(hero, base + '.jpg', 256)

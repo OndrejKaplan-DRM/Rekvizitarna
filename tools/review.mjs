@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const [glbPath, viewsPath, outPrefix, metaPath] = process.argv.slice(2);
 const views = JSON.parse(fs.readFileSync(viewsPath, 'utf8'));
 const meta = metaPath ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : {};
-const ROOT = '/home/claude/atelier';
+const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const THREE_DIR = '/tmp/cdn/node_modules/three';
 const page_html = `<!doctype html><html><head><meta charset="utf-8">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",

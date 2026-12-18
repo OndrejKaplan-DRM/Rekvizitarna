@@ -225,10 +225,10 @@ def water_jet_tile(w=64, h=256, seed=4):
 
 # ---------------------------------------------------------------- dřevo, barva, kovy (dveře, nábytek)
 WOODS = {
-    'oak': {'early': (0.82, 0.68, 0.50), 'late': (0.60, 0.44, 0.28), 'pore': (0.46, 0.33, 0.21), 'rings': 230,
-            'rough': 0.55, 'rays': 0.5},
-    'ash_black': {'early': (0.085, 0.080, 0.075), 'late': (0.055, 0.052, 0.050), 'pore': (0.20, 0.195, 0.19),
-                  'rings': 200, 'rough': 0.50},
+    'oak': {'early': (0.84, 0.69, 0.50), 'late': (0.58, 0.42, 0.26), 'pore': (0.44, 0.31, 0.19), 'rings': 115,
+            'rough': 0.55, 'rays': 0.5, 'streak': 0.12},
+    'ash_black': {'early': (0.095, 0.088, 0.082), 'late': (0.050, 0.047, 0.045), 'pore': (0.24, 0.235, 0.23),
+                  'rings': 95, 'rough': 0.50, 'streak': 0.25},
 }
 
 
@@ -243,17 +243,19 @@ def _board_frame(m):
     u = (P * a1).sum(-1)
     v = (P * a2).sum(-1)
     pid = m['part'].astype(np.float32)
-    off_u = 0.35 + 0.4 * ((np.sin(pid * 12.9898) * 43758.5453) % 1.0)
-    off_v = 0.25 + 0.5 * ((np.sin(pid * 78.233) * 12345.678) % 1.0)
+    # střed letokruhů blízko (0,06–0,25 m): na plochých dílech vzniknou „katedrály“ jako u tangenciálního řezu
+    off_u = 0.06 + 0.19 * ((np.sin(pid * 12.9898) * 43758.5453) % 1.0)
+    off_v = 0.03 + 0.12 * ((np.sin(pid * 78.233) * 12345.678) % 1.0)
     Q = np.stack([along, u, v], -1).astype(np.float32)
     return Q, u + off_u, v + off_v
 
 
 def wood_pattern(m, spec, seed=60):
     Q, cu, cv = _board_frame(m)
-    warp = fbm(Q, 2.0, 3, seed, stretch=(0.12, 1, 1)) * 0.006
+    warp = fbm(Q, 2.0, 3, seed, stretch=(0.12, 1, 1)) * 0.008
     d = np.sqrt(cu * cu + cv * cv) + warp
-    r = (d * spec['rings']) % 1.0
+    # nestejná šířka letokruhů (suché a vlhké roky)
+    r = (d * spec['rings'] + 2.5 * fbm(np.stack([d * 6, d * 6, d * 6], -1).astype(np.float32), 1.0, 2, seed + 5)) % 1.0
     late = ss(0.35, 0.75, r) * (1 - ss(0.88, 1.0, r))
     pores = fbm(Q, 110.0, 2, seed + 1, stretch=(0.025, 1, 1))
     board = fbm(Q, 1.5, 3, seed + 2, stretch=(0.2, 1, 1))
@@ -271,7 +273,9 @@ def wood(m, opt):
     tint = 1 + 0.06 * ((np.sin(m['part'] * 3.71) * 9187.3) % 1.0 - 0.5)
     a = mix(col(*spec['early']), col(*spec['late']), late * 0.75)
     a = mix(a, col(*spec['pore']), pores * 0.45)
-    a = a * ((1 + 0.05 * board) * tint)[..., None]
+    Q, _, _ = _board_frame(m)
+    streak = fbm(Q, 9.0, 3, 68, stretch=(0.04, 1, 1)) * spec.get('streak', 0.1)
+    a = a * ((1 + 0.06 * board + streak) * tint)[..., None]
     a = a * (0.72 + 0.28 * AO)[..., None]
     a = mix(a, np.minimum(a * 1.18 + 0.02, 1), E * ss(0.85, 0.97, AO) * 0.35)
     rough = spec['rough'] + 0.08 * late + 0.1 * pores

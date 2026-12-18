@@ -1,0 +1,33 @@
+{
+ "shots": [
+  {
+   "name": "predek_3-4",
+   "file": "objects/A05_kasna/v01/review/r1_predek_3-4.jpg",
+   "calls": 3,
+   "tris": 10302,
+   "ms": 765
+  },
+  {
+   "name": "zezadu",
+   "file": "objects/A05_kasna/v01/review/r1_zezadu.jpg",
+   "calls": 3,
+   "tris": 10302,
+   "ms": 493
+  },
+  {
+   "name": "hlina_predek",
+   "file": "objects/A05_kasna/v01/review/r1_hlina_predek.jpg",
+   "calls": 3,
+   "tris": 10302,
+   "ms": 485
+  },
+  {
+   "name": "drat",
+   "file": "objects/A05_kasna/v01/review/r1_drat.jpg",
+   "calls": 3,
+   "tris": 64,
+   "ms": 763
+  }
+ ],
+ "errors": []
+}

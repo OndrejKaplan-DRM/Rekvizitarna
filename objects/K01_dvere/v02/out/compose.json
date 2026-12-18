@@ -1,6 +1,6 @@
 {
- "texel_mm": 4.41,
- "atlas": 1024,
+ "texel_mm": 1.75,
+ "atlas": 2048,
  "parts": [
   "casB_H",
   "casB_L",
@@ -28,49 +28,65 @@
   "stopL",
   "stopR"
  ],
- "coverage": 0.407,
+ "coverage": 0.643,
  "skins": {
   "dub": {
    "name": "Dub přírodní, kartáčovaná mosaz",
-   "compose_s": 1.2,
+   "compose_s": 7.9,
    "tiers": {
+    "hi": {
+     "file": "K01_dvere_v02_dub_hi.glb",
+     "bytes": 332428,
+     "gzip": 283074,
+     "gpu_textures": 67108863,
+     "gpu_geometry": 53466,
+     "cpu_decoded": 50331648
+    },
     "mid": {
      "file": "K01_dvere_v02_dub_mid.glb",
-     "bytes": 209892,
-     "gzip": 152879,
+     "bytes": 148020,
+     "gzip": 105659,
      "gpu_textures": 16777215,
-     "gpu_geometry": 68700,
+     "gpu_geometry": 53466,
      "cpu_decoded": 12582912
     },
     "low": {
      "file": "K01_dvere_v02_dub_low.glb",
-     "bytes": 123752,
-     "gzip": 66932,
+     "bytes": 90704,
+     "gzip": 49254,
      "gpu_textures": 4194303,
-     "gpu_geometry": 68700,
+     "gpu_geometry": 53466,
      "cpu_decoded": 3145728
     }
    },
-   "swatch": "#ab8961"
+   "swatch": "#ac8962"
   },
   "salvej": {
    "name": "Šalvějová barva, stará mosaz",
-   "compose_s": 1.8,
+   "compose_s": 8.4,
    "tiers": {
+    "hi": {
+     "file": "K01_dvere_v02_salvej_hi.glb",
+     "bytes": 274636,
+     "gzip": 226986,
+     "gpu_textures": 67108863,
+     "gpu_geometry": 53466,
+     "cpu_decoded": 50331648
+    },
     "mid": {
      "file": "K01_dvere_v02_salvej_mid.glb",
-     "bytes": 191176,
-     "gzip": 134037,
+     "bytes": 130628,
+     "gzip": 88558,
      "gpu_textures": 16777215,
-     "gpu_geometry": 68700,
+     "gpu_geometry": 53466,
      "cpu_decoded": 12582912
     },
     "low": {
      "file": "K01_dvere_v02_salvej_low.glb",
-     "bytes": 117160,
-     "gzip": 60478,
+     "bytes": 86572,
+     "gzip": 45451,
      "gpu_textures": 4194303,
-     "gpu_geometry": 68700,
+     "gpu_geometry": 53466,
      "cpu_decoded": 3145728
     }
    },
@@ -78,26 +94,34 @@
   },
   "jasan": {
    "name": "Černý mořený jasan, matná černá",
-   "compose_s": 1.1,
+   "compose_s": 6.9,
    "tiers": {
+    "hi": {
+     "file": "K01_dvere_v02_jasan_hi.glb",
+     "bytes": 270288,
+     "gzip": 222552,
+     "gpu_textures": 67108863,
+     "gpu_geometry": 53466,
+     "cpu_decoded": 50331648
+    },
     "mid": {
      "file": "K01_dvere_v02_jasan_mid.glb",
-     "bytes": 182984,
-     "gzip": 125852,
+     "bytes": 126000,
+     "gzip": 83437,
      "gpu_textures": 16777215,
-     "gpu_geometry": 68700,
+     "gpu_geometry": 53466,
      "cpu_decoded": 12582912
     },
     "low": {
      "file": "K01_dvere_v02_jasan_low.glb",
-     "bytes": 112984,
-     "gzip": 56343,
+     "bytes": 83184,
+     "gzip": 41996,
      "gpu_textures": 4194303,
-     "gpu_geometry": 68700,
+     "gpu_geometry": 53466,
      "cpu_decoded": 3145728
     }
    },
-   "swatch": "#11100f"
+   "swatch": "#121110"
   }
  },
  "tiers": {
@@ -106,11 +130,11 @@
   "low": 512
  },
  "model": {
-  "tris": 682,
-  "verts": 1346,
+  "tris": 759,
+  "verts": 1019,
   "draws": 3,
   "tris_by_material": {
-   "dub": 682
+   "dub": 759
   },
   "nodes": [
    "zarubn",
@@ -118,6 +142,6 @@
    "klika"
   ]
  },
- "raster_s": 0.1,
- "total_s": 5.4
+ "raster_s": 0.5,
+ "total_s": 29.2
 }
