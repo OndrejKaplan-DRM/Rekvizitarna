@@ -84,8 +84,9 @@ if missing:
 step('import', t)
 
 
-def prep_low(o):
-    """Svaří vrcholy, ostré hrany podle úhlu, hladké stínování."""
+def prep_low(o, name):
+    """Svaří vrcholy, ostré hrany podle úhlu (po dílech: PART[díl].smooth ve stupních), hladké stínování."""
+    smooth = math.radians(PART.get(name, {}).get('smooth', math.degrees(SMOOTH)))
     bpy.context.view_layer.objects.active = o
     o.select_set(True)
     try:
@@ -98,7 +99,7 @@ def prep_low(o):
     bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
     bm.normal_update()
     for e in bm.edges:
-        e.smooth = not (e.is_boundary or (e.is_manifold and e.calc_face_angle(0) > SMOOTH))
+        e.smooth = not (e.is_boundary or (e.is_manifold and e.calc_face_angle(0) > smooth))
     for f in bm.faces:
         f.smooth = True
     bm.to_mesh(o.data)
@@ -160,8 +161,8 @@ def cull_hidden(objs, n_dirs=48):
 
 
 t = time.time()
-for o in LO.values():
-    prep_low(o)
+for name, o in LO.items():
+    prep_low(o, name)
 log['culled_faces'] = cull_hidden(list(LO.values())) if CULL else 0
 step('lowpoly', t)
 

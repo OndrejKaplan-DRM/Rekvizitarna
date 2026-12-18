@@ -1,0 +1,68 @@
+{
+ "shots": [
+  {
+   "name": "predek_3-4",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_predek_3-4.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 949
+  },
+  {
+   "name": "zezadu",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_zezadu.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 495
+  },
+  {
+   "name": "kruzba_detail",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_kruzba_detail.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 606
+  },
+  {
+   "name": "misy_a_fiala",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_misy_a_fiala.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 358
+  },
+  {
+   "name": "shora",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_shora.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 724
+  },
+  {
+   "name": "nizky_pohled",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_nizky_pohled.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 521
+  },
+  {
+   "name": "hlina_predek",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_hlina_predek.jpg",
+   "calls": 2,
+   "tris": 1584,
+   "ms": 248
+  },
+  {
+   "name": "drat",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_drat.jpg",
+   "calls": 4,
+   "tris": 64,
+   "ms": 258
+  },
+  {
+   "name": "roh_sloupek",
+   "file": "/home/claude/rekvizitarna/objects/A05_kasna/v02/review/r4_roh_sloupek.jpg",
+   "calls": 5,
+   "tris": 1902,
+   "ms": 678
+  }
+ ],
+ "errors": []
+}

@@ -41,7 +41,10 @@ def ss(a, b, x):
 
 
 def mix(a, b, t):
-    t = t[..., None] if np.ndim(t) == np.ndim(a) - 1 else t
+    """Lineární prolnutí; barva (3,) nebo pole barev (H, W, 3) s váhou (H, W) se rozšíří samo."""
+    t = np.asarray(t, np.float32)
+    if t.ndim and (np.ndim(a) in (1, t.ndim + 1) or np.ndim(b) in (1, t.ndim + 1)):
+        t = t[..., None]
     return a + (b - a) * t
 
 
@@ -222,8 +225,8 @@ def water_jet_tile(w=64, h=256, seed=4):
 
 # ---------------------------------------------------------------- dřevo, barva, kovy (dveře, nábytek)
 WOODS = {
-    'oak': {'early': (0.80, 0.66, 0.48), 'late': (0.64, 0.48, 0.31), 'pore': (0.50, 0.37, 0.24), 'rings': 260,
-            'rough': 0.55},
+    'oak': {'early': (0.82, 0.68, 0.50), 'late': (0.60, 0.44, 0.28), 'pore': (0.46, 0.33, 0.21), 'rings': 230,
+            'rough': 0.55, 'rays': 0.5},
     'ash_black': {'early': (0.085, 0.080, 0.075), 'late': (0.055, 0.052, 0.050), 'pore': (0.20, 0.195, 0.19),
                   'rings': 200, 'rough': 0.50},
 }
@@ -261,6 +264,10 @@ def wood(m, opt):
     spec = WOODS[opt.get('wood', 'oak')]
     AO, E = m['AO'], m['E']
     late, pores, board = wood_pattern(m, spec)
+    if spec.get('rays'):
+        Q, _, _ = _board_frame(m)
+        rays = ss(0.55, 0.85, fbm(Q, 45.0, 2, 67, stretch=(0.12, 1, 2.5))) * spec['rays']
+        late = late * (1 - 0.6 * rays)
     tint = 1 + 0.06 * ((np.sin(m['part'] * 3.71) * 9187.3) % 1.0 - 0.5)
     a = mix(col(*spec['early']), col(*spec['late']), late * 0.75)
     a = mix(a, col(*spec['pore']), pores * 0.45)
@@ -297,7 +304,7 @@ def brass(m, opt):
     P, AO, E, C = m['P'], m['AO'], m['E'], m['C']
     aged = float(opt.get('aged', 0.0))
     streak = fbm(P, 160.0, 2, 70, stretch=(0.05, 1, 1))
-    base = mix(col(0.96, 0.81, 0.52), col(0.70, 0.53, 0.29), np.full(AO.shape, aged, np.float32))
+    base = col(0.96, 0.81, 0.52) * (1 - aged) + col(0.70, 0.53, 0.29) * aged
     a = base * (1 + 0.04 * streak)[..., None]
     cav = np.clip((0.95 - AO) / 0.5, 0, 1) + np.clip(-C * 2, 0, 1)
     pat = np.clip(cav * aged * 0.9, 0, 1)

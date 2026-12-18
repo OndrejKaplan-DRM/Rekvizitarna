@@ -1,0 +1,3296 @@
+{
+ "generated": "2026-12-18T06:52:41+01:00",
+ "objects": [
+  {
+   "id": "A05_kasna",
+   "name": "Gotická kašna",
+   "category": "Gotická architektura",
+   "description": "Osmiboká kamenná nádrž s kružbami, nárožní sloupky, dřík s listovými hlavicemi, dvě mísy s chrliči a fiála s kraby. Voda teče ze čtyř chrličů každé mísy.",
+   "inspiration": {
+    "kind": "inspirováno",
+    "note": "Typ pozdně gotické městské kašny (např. Kamenná kašna v Kutné Hoře, 1495: mnohoboká nádrž s kružbami). Konkrétní předlohu jsem nekopírovala; rozměry, kružby i fiála jsou vlastní návrh."
+   },
+   "size_m": [
+    3.6,
+    3.42,
+    3.6
+   ],
+   "dynamic": true,
+   "behaviors": [
+    {
+     "type": "uvScroll",
+     "material": "water_jet",
+     "speed": [
+      0,
+      -1.6
+     ]
+    },
+    {
+     "type": "uvScroll",
+     "material": "water_surface",
+     "speed": [
+      0.03,
+      0.015
+     ]
+    }
+   ],
+   "states": [
+    {
+     "id": "voda",
+     "name": "Voda teče",
+     "show": [
+      "w_"
+     ]
+    },
+    {
+     "id": "sucho",
+     "name": "Bez vody",
+     "hide": [
+      "w_"
+     ]
+    }
+   ],
+   "motion": "Voda: posun textury proudů dolů (1,6 m/s) a pomalé vlnění hladin. Kámen je statický.",
+   "joints": [],
+   "thumb": "png/A05_kasna_v02.jpg",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 10238,
+     "verts": 9580,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b6a68b",
+       "tiers": {
+        "one": {
+         "url": "/_blob/bb87a7c1bec105dd784ad03d1f81dfb5",
+         "bytes": 524288,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 429416,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 1.44,
+      "source_chars": 994,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     },
+     "critique": {
+      "date": "2026-12-18",
+      "scores": {
+       "Silueta a proporce": 2,
+       "Detail a rytmus": 1,
+       "Materiál a stáří": 1,
+       "Hospodárnost": 1,
+       "Technická čistota": 3,
+       "Pohyb a stavy": 1
+      },
+      "notes": [
+       "Typ kašny je čitelný, ale díly jsou holé primitivy: válce a kužely bez profilace a bez kružeb.",
+       "10 238 △ padlo hlavně do hladkých rotačních ploch po 128 segmentech; silueta tím nezískala nic.",
+       "Bez textur a bez stáří: jednolité barvy, žádná spára, žádná voda."
+      ],
+      "next": [
+       "profily s římsami a zaoblením zjednodušené odchylkou",
+       "reliéf (kružby, spáry, listy) do normálové mapy",
+       "materiál se stářím podle AO a hran"
+      ]
+     }
+    },
+    {
+     "v": 2,
+     "tris": 1694,
+     "verts": 2299,
+     "draws": 3,
+     "tris_by_material": {
+      "piskovec": 1520,
+      "water_surface": 30,
+      "water_jet": 144
+     },
+     "atlas": 2048,
+     "texel_mm": 4.28,
+     "coverage": 0.619,
+     "skins": [
+      {
+       "id": "piskovec",
+       "name": "Pískovec s mechem",
+       "swatch": "#695f4b",
+       "compose_s": 13.7,
+       "tiers": {
+        "hi": {
+         "bytes": 970368,
+         "gzip": 893183,
+         "gpu_textures": 67545769,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 50659328,
+         "url": "/_blob/dd9c815a3451a0ba7a4b7b7203b26289"
+        },
+        "mid": {
+         "bytes": 451552,
+         "gzip": 375150,
+         "gpu_textures": 17214121,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 12910592,
+         "url": "/_blob/d728158e3d0decf6d680deea2a6a7269"
+        },
+        "low": {
+         "bytes": 253852,
+         "gzip": 177408,
+         "gpu_textures": 4631209,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 3473408,
+         "url": "/_blob/c82f31d03219456852f85f6991121cdf"
+        }
+       }
+      },
+      {
+       "id": "mramor",
+       "name": "Bílý mramor",
+       "swatch": "#a5a59e",
+       "compose_s": 9.5,
+       "tiers": {
+        "hi": {
+         "bytes": 1017852,
+         "gzip": 940944,
+         "gpu_textures": 67545769,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 50659328,
+         "url": "/_blob/5c467c8088c885e5d3d146802674540a"
+        },
+        "mid": {
+         "bytes": 476512,
+         "gzip": 399617,
+         "gpu_textures": 17214121,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 12910592,
+         "url": "/_blob/178973142ab1fe25517d1585bdf04ef8"
+        },
+        "low": {
+         "bytes": 262404,
+         "gzip": 185589,
+         "gpu_textures": 4631209,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 3473408,
+         "url": "/_blob/8a9884c7b76cbd37c1f00f4ef45e3725"
+        }
+       }
+      },
+      {
+       "id": "bronz",
+       "name": "Patinovaný bronz",
+       "swatch": "#505540",
+       "compose_s": 8.4,
+       "tiers": {
+        "hi": {
+         "bytes": 1061608,
+         "gzip": 984802,
+         "gpu_textures": 67545769,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 50659328,
+         "url": "/_blob/b62754ba2fe356bb63109a9634603ec7"
+        },
+        "mid": {
+         "bytes": 481596,
+         "gzip": 404981,
+         "gpu_textures": 17214121,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 12910592,
+         "url": "/_blob/b8c5fea19b5b4cab8e765898c7776fb9"
+        },
+        "low": {
+         "bytes": 264940,
+         "gzip": 187843,
+         "gpu_textures": 4631209,
+         "gpu_geometry": 117124,
+         "cpu_decoded": 3473408,
+         "url": "/_blob/27774cfb9376ed88976f86b41a82ea60"
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 56,
+      "runs": 17,
+      "source_chars": 12009,
+      "build_s": 588.9,
+      "steps": {
+       "zapékání": 543.5,
+       "vzhledy": 38.8,
+       "snímky": 6.5
+      },
+      "note": "před nástrojem build.py: 9 sestavení ve Scultě (3 úpravy kružeb, rozpočet trojúhelníků), 4 zapečení v Blenderu, 1 složení vzhledů, 1 sada snímků kritika r1–r3 a opravy: zakrývání podle 9 bodů plochy, UV ABF (pokrytí 48 → 62 %), atlas 2048, nadvzorkování 2× (schody AO), stáří kamene, důlky místo prasklin"
+     },
+     "critique": {
+      "date": "2026-12-18",
+      "sheet": "review/r4_sheet.jpg",
+      "scores": {
+       "Silueta a proporce": 4,
+       "Detail a rytmus": 4,
+       "Materiál a stáří": 3,
+       "Hospodárnost": 4,
+       "Technická čistota": 4,
+       "Pohyb a stavy": 3
+      },
+      "notes": [
+       "Gotický typ je čitelný i z dálky: osmiboká nádrž s římsou a stupněm, osmiboký dřík s listovou hlavicí, dvě mísy s chrliči a fiála s kraby a kytkou.",
+       "Kružby (dva lomené oblouky s trojlistem a čtyřlist v kruhu), nárožní sloupky, spáry římsy, odštěpky, jazyky pod mísami a slepé oblouky fiály nestojí ani jeden trojúhelník: jsou v normálové mapě a AO.",
+       "1 520 △ kamene + 174 △ vody, 3 volání kreslení; v1 měla 10 238 △ bez textur. Smazáno 96 neviditelných ploch (dna, styky dílů).",
+       "Zblízka je pískovec trochu hladký: chybí jemná eroze, barevné rozdíly jednotlivých kamenů jsou slabé. Chrliče jsou zblízka hranaté hranoly.",
+       "Voda teče (posun textury proudů 1,6 m/s, vlnění hladin), ale v místě dopadu chybí odstřik a kruhy na hladině."
+      ],
+      "next": [
+       "jemná eroze a vrstvy pískovce v reliéfu, výraznější odstíny kamenů",
+       "odstřik a kruhy na hladině v místě dopadu proudů",
+       "chrliče kulaté (6 stěn) nebo maskarony do siluety"
+      ]
+     },
+     "sheet": "png/A05_kasna_v02_sheet.jpg",
+     "thumb_big": "png/A05_kasna_v02_big.jpg"
+    }
+   ]
+  },
+  {
+   "id": "K01_dvere",
+   "name": "Lamelové dveře",
+   "category": "Stavební prvky a interiér",
+   "description": "Moderní bezfalcové dveře 80/197: 33 půlkulatých lamel na obou stranách, rámeček, obložková zárubeň 150 mm s pokosovými obložkami a stínovou drážkou, klika na kulaté rozetě a štítek s klíčem (rozteč 72 mm), skryté závěsy.",
+   "inspiration": {
+    "kind": "inspirováno",
+    "note": "Současný trend lamelových (reeded) dveří a nábytku 2023–2026: svislé půlkulaté lamely, minimální kování, skryté závěsy. Konkrétní výrobek jsem nekopírovala; rozměry podle české normy dveří 80/197."
+   },
+   "size_m": [
+    0.946,
+    2.076,
+    0.18
+   ],
+   "view_dist": 1.7,
+   "dynamic": true,
+   "motion": "Křídlo na pantu s tlumenou pružinou (samozavírač, doraz s odskokem), klika s vratnou pružinou. Otevření: klika dolů, po 0,25 s se křídlo pohne, klika se vrátí.",
+   "joints": [
+    {
+     "id": "kridlo",
+     "name": "Křídlo",
+     "type": "hinge",
+     "node": "kridlo",
+     "axis": [
+      0,
+      -1,
+      0
+     ],
+     "limits": [
+      0,
+      100
+     ],
+     "k": 18,
+     "zeta": 0.7,
+     "bounce": 0.25
+    },
+    {
+     "id": "klika",
+     "name": "Klika",
+     "type": "hinge",
+     "node": "klika",
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "limits": [
+      0,
+      40
+     ],
+     "k": 260,
+     "zeta": 0.6,
+     "bounce": 0.1
+    }
+   ],
+   "actions": [
+    {
+     "name": "Otevřít",
+     "seq": [
+      [
+       "klika",
+       38
+      ],
+      250,
+      [
+       "kridlo",
+       95,
+       {
+        "k": 18,
+        "zeta": 0.7
+       }
+      ],
+      350,
+      [
+       "klika",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Zavřít",
+     "seq": [
+      [
+       "kridlo",
+       0,
+       {
+        "k": 18,
+        "zeta": 0.75
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Zabouchnout",
+     "seq": [
+      [
+       "kridlo",
+       0,
+       {
+        "k": 90,
+        "zeta": 0.18
+       }
+      ]
+     ]
+    },
+    {
+     "name": "Klika",
+     "seq": [
+      [
+       "klika",
+       38
+      ],
+      400,
+      [
+       "klika",
+       0
+      ]
+     ]
+    },
+    {
+     "name": "Pootevřít",
+     "seq": [
+      [
+       "klika",
+       38
+      ],
+      200,
+      [
+       "kridlo",
+       25,
+       {
+        "k": 14,
+        "zeta": 0.8
+       }
+      ],
+      300,
+      [
+       "klika",
+       0
+      ]
+     ]
+    }
+   ],
+   "states": [
+    {
+     "id": "zavreno",
+     "name": "Zavřeno",
+     "joints": {
+      "kridlo": 0,
+      "klika": 0
+     }
+    },
+    {
+     "id": "pootevreno",
+     "name": "Pootevřeno",
+     "joints": {
+      "kridlo": 25
+     }
+    },
+    {
+     "id": "otevreno",
+     "name": "Otevřeno",
+     "joints": {
+      "kridlo": 95
+     }
+    }
+   ],
+   "staging": {
+    "wall": {
+     "width": 2.4,
+     "height": 2.7,
+     "thickness": 0.15,
+     "opening": [
+      0.856,
+      2.006
+     ],
+     "color": 15265755
+    }
+   },
+   "behaviors": [],
+   "thumb": "png/K01_dvere_v02.jpg",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: pilot pro xEngine – kvádry dveří z xForge převedené do Sculty jedna ku jedné (funkce dobrá, vzhled z roku 1980).",
+     "tris": 1264,
+     "verts": 1849,
+     "draws": 5,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#5a3a1e",
+       "tiers": {
+        "one": {
+         "url": "/_blob/1356b791962fb5b135b46e5ef7596874",
+         "bytes": 71164,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 66752,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 40,
+      "estimate": true,
+      "runs": 6,
+      "build_s": 0.06,
+      "source_chars": 2548,
+      "note": "Pilot v xEngineMerge (D-075): dveře 1,0 × 2,1 m na stejné kostře jako xForge; Sculta 62 ms."
+     },
+     "critique": {
+      "date": "2026-12-18",
+      "scores": {
+       "Silueta a proporce": 3,
+       "Detail a rytmus": 1,
+       "Materiál a stáří": 1,
+       "Hospodárnost": 2,
+       "Technická čistota": 4,
+       "Pohyb a stavy": 2
+      },
+      "notes": [
+       "Funkčně správné (kostra, kolize a těsnění z xForge), vzhledem dveře z výslechové místnosti roku 1980: rovné kvádry, kazety bez profilu, klika jako trubka.",
+       "Z 1 264 △ připadla polovina na kliku a panty; plochy, které divák vidí, nemají nic.",
+       "Bez textur, bez kresby dřeva; směr kresby by navíc šel napříč svislými vlysy (nález pilotu)."
+      ],
+      "next": [
+       "současný návrh (lamely, skryté závěsy, minimální kování)",
+       "kresba dřeva podle delší strany každého dílu",
+       "pohyb s váhou: pružina, tlumení, klika s vratnou pružinou"
+      ]
+     }
+    },
+    {
+     "v": 2,
+     "tris": 682,
+     "verts": 1346,
+     "draws": 3,
+     "tris_by_material": {
+      "dub": 682
+     },
+     "atlas": 1024,
+     "texel_mm": 4.41,
+     "coverage": 0.407,
+     "skins": [
+      {
+       "id": "dub",
+       "name": "Dub přírodní, kartáčovaná mosaz",
+       "swatch": "#ab8961",
+       "compose_s": 1.2,
+       "tiers": {
+        "mid": {
+         "bytes": 209892,
+         "gzip": 152879,
+         "gpu_textures": 16777215,
+         "gpu_geometry": 68700,
+         "cpu_decoded": 12582912,
+         "url": "K01_dvere_v02_dub_mid.glb"
+        },
+        "low": {
+         "bytes": 123752,
+         "gzip": 66932,
+         "gpu_textures": 4194303,
+         "gpu_geometry": 68700,
+         "cpu_decoded": 3145728,
+         "url": "K01_dvere_v02_dub_low.glb"
+        }
+       }
+      },
+      {
+       "id": "salvej",
+       "name": "Šalvějová barva, stará mosaz",
+       "swatch": "#8f9986",
+       "compose_s": 1.8,
+       "tiers": {
+        "mid": {
+         "bytes": 191176,
+         "gzip": 134037,
+         "gpu_textures": 16777215,
+         "gpu_geometry": 68700,
+         "cpu_decoded": 12582912,
+         "url": "K01_dvere_v02_salvej_mid.glb"
+        },
+        "low": {
+         "bytes": 117160,
+         "gzip": 60478,
+         "gpu_textures": 4194303,
+         "gpu_geometry": 68700,
+         "cpu_decoded": 3145728,
+         "url": "K01_dvere_v02_salvej_low.glb"
+        }
+       }
+      },
+      {
+       "id": "jasan",
+       "name": "Černý mořený jasan, matná černá",
+       "swatch": "#11100f",
+       "compose_s": 1.1,
+       "tiers": {
+        "mid": {
+         "bytes": 182984,
+         "gzip": 125852,
+         "gpu_textures": 16777215,
+         "gpu_geometry": 68700,
+         "cpu_decoded": 12582912,
+         "url": "K01_dvere_v02_jasan_mid.glb"
+        },
+        "low": {
+         "bytes": 112984,
+         "gzip": 56343,
+         "gpu_textures": 4194303,
+         "gpu_geometry": 68700,
+         "cpu_decoded": 3145728,
+         "url": "K01_dvere_v02_jasan_low.glb"
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 0,
+      "runs": 2,
+      "source_chars": 6247,
+      "build_s": 11.3,
+      "steps": {
+       "vzhledy": 5.6,
+       "snímky": 5.7
+      },
+      "note": ""
+     },
+     "sheet": "png/K01_dvere_v02_sheet.jpg",
+     "thumb_big": "png/K01_dvere_v02_big.jpg"
+    }
+   ]
+  },
+  {
+   "id": "A01_sloup",
+   "name": "Gotický sloup osmiboký s patkou a hlavicí",
+   "category": "Gotická architektura",
+   "description": "Gotický sloup osmiboký s patkou a hlavicí.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.8,
+    3.32,
+    0.8
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/A01_sloup.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 228,
+     "verts": 376,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b6a68b",
+       "tiers": {
+        "one": {
+         "url": "/_blob/d5ae83d8641931f48ebb9480e03b0e7a",
+         "bytes": 20480,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 14768,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 475,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "A02_portal",
+   "name": "Lomený gotický portál se sloupky a schody",
+   "category": "Gotická architektura",
+   "description": "Lomený gotický portál se sloupky a schody.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    3.0,
+    4.752,
+    2.15
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/A02_portal.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 588,
+     "verts": 706,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b6a68b",
+       "tiers": {
+        "one": {
+         "url": "/_blob/d430d24ecd490b7f7e3890067569ad88",
+         "bytes": 38912,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 29648,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.06,
+      "source_chars": 786,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "A03_rozeta",
+   "name": "Kružbové okno",
+   "category": "Gotická architektura",
+   "description": "Kružbové okno – rozeta s osmi okny a kruhy.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    3.0,
+    3.0,
+    0.25
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/A03_rozeta.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 6880,
+     "verts": 7286,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b6a68b",
+       "tiers": {
+        "one": {
+         "url": "/_blob/fbc0a2482029819899b4f852839b8cb8",
+         "bytes": 392192,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 315712,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.77,
+      "source_chars": 692,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "A04_schodiste",
+   "name": "Točité schodiště se středovým sloupem a zábradlím",
+   "category": "Gotická architektura",
+   "description": "Točité schodiště se středovým sloupem a zábradlím.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    2.364,
+    5.215,
+    2.364
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/A04_schodiste.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 4012,
+     "verts": 5954,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#726d65",
+       "tiers": {
+        "one": {
+         "url": "/_blob/32533ea9390bd21da849cf33aedf11d2",
+         "bytes": 311296,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 238672,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 14.37,
+      "source_chars": 536,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "B01_dyka",
+   "name": "Dýka",
+   "category": "Zbraně a výstroj",
+   "description": "Dýka.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.503,
+    0.036,
+    0.11
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/B01_dyka.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 254,
+     "verts": 364,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#bdc2ca",
+       "tiers": {
+        "one": {
+         "url": "/_blob/cfe5bcf019cf4741c001174804ab8aa0",
+         "bytes": 21504,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 14696,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.02,
+      "source_chars": 456,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "B02_sekera",
+   "name": "Válečná sekera",
+   "category": "Zbraně a výstroj",
+   "description": "Válečná sekera.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.26,
+    0.858,
+    0.038
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/B02_sekera.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1012,
+     "verts": 1279,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#9ca1ab",
+       "tiers": {
+        "one": {
+         "url": "/_blob/1e363ddb102d44a36fb4ea62544df3ba",
+         "bytes": 70656,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 53072,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.05,
+      "source_chars": 546,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "B03_palcat",
+   "name": "Palcát s hroty",
+   "category": "Zbraně a výstroj",
+   "description": "Palcát s hroty.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.176,
+    0.76,
+    0.176
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/B03_palcat.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 2848,
+     "verts": 2775,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#59595e",
+       "tiers": {
+        "one": {
+         "url": "/_blob/4884cdcd03b17b98a4d0d85e7cdbb30b",
+         "bytes": 153600,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 122976,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.24,
+      "source_chars": 718,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "B04_stit",
+   "name": "Kulatý štít s puklicí, obručí a nýty",
+   "category": "Zbraně a výstroj",
+   "description": "Kulatý štít s puklicí, obručí a nýty.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.94,
+    0.12,
+    0.94
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/B04_stit.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 12120,
+     "verts": 13361,
+     "draws": 4,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#4d4d52",
+       "tiers": {
+        "one": {
+         "url": "/_blob/db1c983a04039ebe94c92577da20217e",
+         "bytes": 719872,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 572992,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 1.08,
+      "source_chars": 796,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "B05_revolver",
+   "name": "Retro revolver",
+   "category": "Zbraně a výstroj",
+   "description": "Retro revolver.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.285,
+    0.177,
+    0.044
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/B05_revolver.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1604,
+     "verts": 1717,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#414854",
+       "tiers": {
+        "one": {
+         "url": "/_blob/f4872d22d31c84c7d3d91a97cbf5e08b",
+         "bytes": 95232,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 74192,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.14,
+      "source_chars": 1387,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C01_bedna",
+   "name": "Dřevěná bedna s lištami",
+   "category": "Vesnice a hospodářství",
+   "description": "Dřevěná bedna s lištami.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.82,
+    0.6,
+    0.62
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/C01_bedna.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 232,
+     "verts": 302,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#9c7448",
+       "tiers": {
+        "one": {
+         "url": "/_blob/888238d43c76c52ccca0a1272280c6ff",
+         "bytes": 17408,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 12448,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 350,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C02_sud",
+   "name": "Sud s obručemi",
+   "category": "Vesnice a hospodářství",
+   "description": "Sud s obručemi.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.61,
+    0.8,
+    0.61
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/C02_sud.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1196,
+     "verts": 1256,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#59595e",
+       "tiers": {
+        "one": {
+         "url": "/_blob/4785da0d0db32158874d1639b3305fa7",
+         "bytes": 70656,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 54544,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.05,
+      "source_chars": 494,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C03_studna",
+   "name": "Studna s rumpálem a stříškou",
+   "category": "Vesnice a hospodářství",
+   "description": "Studna s rumpálem a stříškou.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.775,
+    2.55,
+    1.5
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/C03_studna.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1798,
+     "verts": 2291,
+     "draws": 4,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#7e5436",
+       "tiers": {
+        "one": {
+         "url": "/_blob/97cc5f2a2c9a704d119a6d93ce9dda34",
+         "bytes": 125952,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 94888,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.22,
+      "source_chars": 941,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C04_vozik",
+   "name": "Dvoukolový vozík s loukoťovými koly",
+   "category": "Vesnice a hospodářství",
+   "description": "Dvoukolový vozík s loukoťovými koly.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    2.705,
+    1.42,
+    1.4
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/C04_vozik.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 4658,
+     "verts": 4295,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#9c7448",
+       "tiers": {
+        "one": {
+         "url": "/_blob/0b99e2d5b21980d4a1efee0390b71b74",
+         "bytes": 140288,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 193336,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.25,
+      "source_chars": 941,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C05_vodnikolo",
+   "name": "Vodní kolo s lopatkami a žlabem",
+   "category": "Vesnice a hospodářství",
+   "description": "Vodní kolo s lopatkami a žlabem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    2.95,
+    3.1,
+    1.8
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/C05_vodnikolo.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 11284,
+     "verts": 11390,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#59595e",
+       "tiers": {
+        "one": {
+         "url": "/_blob/c37a5124fe29ca9a44f4a169074de651",
+         "bytes": 618496,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 499888,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 3.46,
+      "source_chars": 919,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "D01_stolicka",
+   "name": "Trojnohá stolička",
+   "category": "Nábytek",
+   "description": "Trojnohá stolička.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.36,
+    0.483,
+    0.36
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/D01_stolicka.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 236,
+     "verts": 328,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#9c7448",
+       "tiers": {
+        "one": {
+         "url": "/_blob/2b470b8254e2c999291724a146103ef2",
+         "bytes": 18432,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 13328,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 302,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "D02_stul",
+   "name": "Selský stůl s trnoží",
+   "category": "Nábytek",
+   "description": "Selský stůl s trnoží.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.6,
+    0.78,
+    0.85
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/D02_stul.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 456,
+     "verts": 584,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#8b6541",
+       "tiers": {
+        "one": {
+         "url": "/_blob/94179c2fdb55e9b2ed45086b80a2b59f",
+         "bytes": 32768,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 24160,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.05,
+      "source_chars": 564,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "D03_zidle",
+   "name": "Židle s vyřezávaným opěradlem a soustruženými nohami",
+   "category": "Nábytek",
+   "description": "Židle s vyřezávaným opěradlem a soustruženými nohami.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.44,
+    0.93,
+    0.422
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/D03_zidle.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 2192,
+     "verts": 2146,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#6a482f",
+       "tiers": {
+        "one": {
+         "url": "/_blob/19c6ba79a7d59441d56eeae839ea9b7b",
+         "bytes": 117760,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 94976,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.14,
+      "source_chars": 803,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "D04_truhla",
+   "name": "Truhla s kováním, zámkem a oblým víkem",
+   "category": "Nábytek",
+   "description": "Truhla s kováním, zámkem a oblým víkem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.04,
+    0.74,
+    0.595
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/D04_truhla.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 4290,
+     "verts": 5396,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#4d4d52",
+       "tiers": {
+        "one": {
+         "url": "/_blob/43175f3b62a56660fed8ddec363b598c",
+         "bytes": 287744,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 224152,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.55,
+      "source_chars": 1005,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "D05_lustr",
+   "name": "Kovaný lustr se 12 svícemi",
+   "category": "Nábytek",
+   "description": "Kovaný lustr se 12 svícemi.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.28,
+    1.588,
+    1.28
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/D05_lustr.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 15614,
+     "verts": 15008,
+     "draws": 4,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#313136",
+       "tiers": {
+        "one": {
+         "url": "/_blob/e6029c5bcc49ef34baa22a6f2b7d8d45",
+         "bytes": 819200,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 667624,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 3.53,
+      "source_chars": 1123,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "E01_miska",
+   "name": "Dřevěná miska",
+   "category": "Nádobí a kuchyně",
+   "description": "Dřevěná miska.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.24,
+    0.072,
+    0.24
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/E01_miska.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 336,
+     "verts": 309,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#9c7448",
+       "tiers": {
+        "one": {
+         "url": "/_blob/e538adcfbbe6742a1d2621778496561d",
+         "bytes": 18432,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 13920,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 212,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "E02_korbel",
+   "name": "Cínový korbel s víčkem a uchem",
+   "category": "Nádobí a kuchyně",
+   "description": "Cínový korbel s víčkem a uchem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.144,
+    0.193,
+    0.104
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/E02_korbel.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1778,
+     "verts": 1393,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#9c9f9c",
+       "tiers": {
+        "one": {
+         "url": "/_blob/b3263b05aa3242331eb71e6a6c3cc9ee",
+         "bytes": 78848,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 65912,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.07,
+      "source_chars": 567,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "E03_dzban",
+   "name": "Keramický džbán s hubičkou",
+   "category": "Nádobí a kuchyně",
+   "description": "Keramický džbán s hubičkou.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.266,
+    0.311,
+    0.23
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/E03_dzban.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 2440,
+     "verts": 1837,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b16a48",
+       "tiers": {
+        "one": {
+         "url": "/_blob/40bc29e1ba8b9b840e9ae0d7a1c4fb93",
+         "bytes": 104448,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 88064,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.11,
+      "source_chars": 523,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "E04_kotlik",
+   "name": "Kotlík na trojnožce s řetězem a ohništěm",
+   "category": "Nádobí a kuchyně",
+   "description": "Kotlík na trojnožce s řetězem a ohništěm.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.98,
+    1.478,
+    0.959
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/E04_kotlik.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 5760,
+     "verts": 8188,
+     "draws": 5,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#7e7972",
+       "tiers": {
+        "one": {
+         "url": "/_blob/cc1f106bd823bc43bd1600a811f3d442",
+         "bytes": 434176,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 331136,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.43,
+      "source_chars": 1164,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "E05_samovar",
+   "name": "Mosazný samovar s kohoutkem, držadly a ornamenty",
+   "category": "Nádobí a kuchyně",
+   "description": "Mosazný samovar s kohoutkem, držadly a ornamenty.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.552,
+    0.775,
+    0.4
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/E05_samovar.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 14516,
+     "verts": 13322,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#e9e9f1",
+       "tiers": {
+        "one": {
+         "url": "/_blob/f729237d6c818c73e64e9e5622324a40",
+         "bytes": 729088,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 600496,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 4.23,
+      "source_chars": 1497,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "F01_barel",
+   "name": "Ocelový barel 200 l",
+   "category": "Průmysl a sci-fi",
+   "description": "Ocelový barel 200 l.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.6,
+    0.9,
+    0.6
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/F01_barel.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 512,
+     "verts": 560,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b12a1f",
+       "tiers": {
+        "one": {
+         "url": "/_blob/0fb163dcad0761a89240d3a3d303c569",
+         "bytes": 31744,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 24064,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 247,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "F02_kontejner",
+   "name": "Kovová přepravní bedna s žebry a úchyty",
+   "category": "Průmysl a sci-fi",
+   "description": "Kovová přepravní bedna s žebry a úchyty.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.344,
+    0.72,
+    0.86
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/F02_kontejner.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 2444,
+     "verts": 3304,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#4d5c3f",
+       "tiers": {
+        "one": {
+         "url": "/_blob/d0fd2ab8904c3cbfb9c983b627441d6f",
+         "bytes": 176128,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 135056,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.31,
+      "source_chars": 835,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "F03_potrubi",
+   "name": "Potrubní uzel",
+   "category": "Průmysl a sci-fi",
+   "description": "Potrubní uzel – koleno, příruby, ventil s ručním kolem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.72,
+    1.8,
+    0.4
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/F03_potrubi.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 3684,
+     "verts": 3866,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#979c97",
+       "tiers": {
+        "one": {
+         "url": "/_blob/ce22106d71163c9e30615ed7e5fa84ec",
+         "bytes": 210944,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 167920,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.31,
+      "source_chars": 1112,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "F04_generator",
+   "name": "Dieselový generátor s chladicími žebry a výfukem",
+   "category": "Průmysl a sci-fi",
+   "description": "Dieselový generátor s chladicími žebry a výfukem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.61,
+    1.35,
+    0.8
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/F04_generator.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1618,
+     "verts": 2067,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#72777e",
+       "tiers": {
+        "one": {
+         "url": "/_blob/18a55da7145f4d7e1a4020a7f8079720",
+         "bytes": 112640,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 85560,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.17,
+      "source_chars": 1220,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "F05_terminal",
+   "name": "Sci-fi terminál s klávesnicí, obrazovkou a kabely",
+   "category": "Průmysl a sci-fi",
+   "description": "Sci-fi terminál s klávesnicí, obrazovkou a kabely.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.64,
+    1.427,
+    1.05
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/F05_terminal.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 2908,
+     "verts": 4691,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#1fe497",
+       "tiers": {
+        "one": {
+         "url": "/_blob/c856ab30978ff45fafc2550864c6b2f2",
+         "bytes": 246784,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 185008,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 1.03,
+      "source_chars": 1192,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "G01_matice",
+   "name": "Šestihranná matice M24",
+   "category": "Strojní díly",
+   "description": "Šestihranná matice M24.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.04,
+    0.019,
+    0.036
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/G01_matice.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 216,
+     "verts": 286,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b1b6b6",
+       "tiers": {
+        "one": {
+         "url": "/_blob/596fdb37afa02039e19cdbbf7f59137d",
+         "bytes": 16384,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 11744,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.02,
+      "source_chars": 190,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "G02_sroub",
+   "name": "Šroub se šestihrannou hlavou a závitem, s podložkou",
+   "category": "Strojní díly",
+   "description": "Šroub se šestihrannou hlavou a závitem, s podložkou.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.044,
+    0.077,
+    0.044
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/G02_sroub.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 7072,
+     "verts": 6892,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b1b6b6",
+       "tiers": {
+        "one": {
+         "url": "/_blob/b8d4e1b7f827703d8d3d4e1d959a44e0",
+         "bytes": 375808,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 305408,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.27,
+      "source_chars": 446,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "G03_lozisko",
+   "name": "Kuličkové ložisko 6205",
+   "category": "Strojní díly",
+   "description": "Kuličkové ložisko 6205.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.052,
+    0.015,
+    0.052
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/G03_lozisko.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 18936,
+     "verts": 15790,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b18b41",
+       "tiers": {
+        "one": {
+         "url": "/_blob/53f9faf695e8710de738ca75e759a57f",
+         "bytes": 875520,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 732512,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 1.12,
+      "source_chars": 745,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "G04_soukoli",
+   "name": "Trojité čelní soukolí na desce",
+   "category": "Strojní díly",
+   "description": "Trojité čelní soukolí na desce.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.17,
+    0.025,
+    0.09
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/G04_soukoli.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 5032,
+     "verts": 5680,
+     "draws": 5,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#c5cacf",
+       "tiers": {
+        "one": {
+         "url": "/_blob/1e3b7e52590662efd56d9ceda371cdc8",
+         "bytes": 309248,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 242144,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.25,
+      "source_chars": 897,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "G05_hodinovystroj",
+   "name": "Hodinový stroj",
+   "category": "Strojní díly",
+   "description": "Hodinový stroj – platiny, sloupky, 5 kol, kotva a kyvadlo.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.12,
+    0.245,
+    0.04
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/G05_hodinovystroj.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 15092,
+     "verts": 16918,
+     "draws": 8,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#dab152",
+       "tiers": {
+        "one": {
+         "url": "/_blob/e331448d34ae3c3aa235ddd7cfae6641",
+         "bytes": 913408,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 722480,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 20.85,
+      "source_chars": 2195,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "H01_zkumavka",
+   "name": "Zkumavka s roztokem",
+   "category": "Laboratoř",
+   "description": "Zkumavka s roztokem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.022,
+    0.155,
+    0.022
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/H01_zkumavka.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 352,
+     "verts": 386,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#36b14d",
+       "tiers": {
+        "one": {
+         "url": "/_blob/0a596298ec26a062562a4c70f58e7138",
+         "bytes": 23552,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 16576,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 406,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "H02_banka",
+   "name": "Erlenmeyerova baňka 250 ml se zátkou",
+   "category": "Laboratoř",
+   "description": "Erlenmeyerova baňka 250 ml se zátkou.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.086,
+    0.155,
+    0.086
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/H02_banka.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1528,
+     "verts": 1555,
+     "draws": 4,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#d74d97",
+       "tiers": {
+        "one": {
+         "url": "/_blob/31e9e707fcb1d3aa944d5cce34f54fea",
+         "bytes": 89088,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 68096,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.11,
+      "source_chars": 731,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "H03_stojan",
+   "name": "Dřevěný stojan s 12 zkumavkami",
+   "category": "Laboratoř",
+   "description": "Dřevěný stojan s 12 zkumavkami.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.28,
+    0.155,
+    0.08
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/H03_stojan.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 7078,
+     "verts": 7612,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#4d7ee4",
+       "tiers": {
+        "one": {
+         "url": "/_blob/b30ad083c8102f6f65fb9aaeb465e25b",
+         "bytes": 180224,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 328520,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.27,
+      "source_chars": 995,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "H04_kahan",
+   "name": "Lihový kahan, trojnožka se síťkou a kádinka",
+   "category": "Laboratoř",
+   "description": "Lihový kahan, trojnožka se síťkou a kádinka.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.197,
+    0.305,
+    0.178
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/H04_kahan.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 6104,
+     "verts": 6839,
+     "draws": 6,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#d7f1ff",
+       "tiers": {
+        "one": {
+         "url": "/_blob/6be92673e8e9b4aa22d89c56c575f109",
+         "bytes": 372736,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 292096,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 1.48,
+      "source_chars": 1257,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "H05_mikroskop",
+   "name": "Laboratorní mikroskop",
+   "category": "Laboratoř",
+   "description": "Laboratorní mikroskop – stativ, revolverová hlava, objektivy, stolek, šrouby.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.18,
+    0.396,
+    0.22
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/H05_mikroskop.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 4896,
+     "verts": 4950,
+     "draws": 4,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#cfd5da",
+       "tiers": {
+        "one": {
+         "url": "/_blob/e6160614f0aed7a8a831a5c103591481",
+         "bytes": 272384,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 217152,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.53,
+      "source_chars": 1840,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I01_nahrobek",
+   "name": "Jednoduchý náhrobek",
+   "category": "Hřbitov a podzemí",
+   "description": "Jednoduchý náhrobek.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.8,
+    1.1,
+    0.3
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/I01_nahrobek.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 204,
+     "verts": 260,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#7e7e83",
+       "tiers": {
+        "one": {
+         "url": "/_blob/a25d8d41a4d4263173cee01eafdc4521",
+         "bytes": 15360,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 10768,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.02,
+      "source_chars": 398,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I02_kriz",
+   "name": "Keltský kříž s kruhem a podstavcem",
+   "category": "Hřbitov a podzemí",
+   "description": "Keltský kříž s kruhem a podstavcem.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.9,
+    1.9,
+    0.35
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/I02_kriz.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1690,
+     "verts": 1918,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#72796a",
+       "tiers": {
+        "one": {
+         "url": "/_blob/195b983f3ebedcf8a2acdaf21f6e1432",
+         "bytes": 103424,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 81656,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.16,
+      "source_chars": 484,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I03_rakev",
+   "name": "Šestiboká rakev s víkem a kováním",
+   "category": "Hřbitov a podzemí",
+   "description": "Šestiboká rakev s víkem a kováním.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    2.04,
+    0.568,
+    0.684
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/I03_rakev.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 1880,
+     "verts": 1753,
+     "draws": 4,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#b18b41",
+       "tiers": {
+        "one": {
+         "url": "/_blob/11a54b55b38fc08e511c9e7824b2378d",
+         "bytes": 100352,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 78656,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.16,
+      "source_chars": 1016,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I04_poklad",
+   "name": "Otevřená truhla s pokladem",
+   "category": "Hřbitov a podzemí",
+   "description": "Otevřená truhla s pokladem – mince, drahokamy, pohár.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.82,
+    0.635,
+    0.76
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/I04_poklad.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 19948,
+     "verts": 23563,
+     "draws": 6,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#d71f2a",
+       "tiers": {
+        "one": {
+         "url": "/_blob/3d8e5dc380b431af0203587d5f303c00",
+         "bytes": 1258496,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 993392,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 65.42,
+      "source_chars": 1401,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I05_brana",
+   "name": "Kovaná hřbitovní brána se spirálami, hroty a pilíři",
+   "category": "Hřbitov a podzemí",
+   "description": "Kovaná hřbitovní brána se spirálami, hroty a pilíři.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    3.0,
+    2.7,
+    0.5
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/I05_brana.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 19362,
+     "verts": 25415,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#2a2a2c",
+       "tiers": {
+        "one": {
+         "url": "/_blob/1a1b9c8c8092b133eb848fe079e2716e",
+         "bytes": 762880,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 1045624,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.81,
+      "source_chars": 1035,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "J01_kuzel",
+   "name": "Dopravní kužel s reflexními pruhy",
+   "category": "Město a ulice",
+   "description": "Dopravní kužel s reflexními pruhy.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.38,
+    0.73,
+    0.38
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/J01_kuzel.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 320,
+     "verts": 370,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#ff6514",
+       "tiers": {
+        "one": {
+         "url": "/_blob/4cfff1158690c5481b223beee83f4bd7",
+         "bytes": 23552,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 15680,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.03,
+      "source_chars": 416,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "J02_kos",
+   "name": "Perforovaný odpadkový koš na sloupku",
+   "category": "Město a ulice",
+   "description": "Perforovaný odpadkový koš na sloupku.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.46,
+    1.0,
+    0.53
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/J02_kos.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 5892,
+     "verts": 6470,
+     "draws": 2,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#2a593a",
+       "tiers": {
+        "one": {
+         "url": "/_blob/24b670927f8b52595e8e5a0a66dd7597",
+         "bytes": 349184,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 277744,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 2.12,
+      "source_chars": 577,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "J03_lampa",
+   "name": "Historická pouliční lampa",
+   "category": "Město a ulice",
+   "description": "Historická pouliční lampa.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.48,
+    3.75,
+    0.416
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/J03_lampa.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 870,
+     "verts": 914,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#23362a",
+       "tiers": {
+        "one": {
+         "url": "/_blob/1d83695975bb466f6f376786f2897c3d",
+         "bytes": 53248,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 39688,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.06,
+      "source_chars": 763,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "J04_hydrant",
+   "name": "Nadzemní hydrant s víčky a šrouby",
+   "category": "Město a ulice",
+   "description": "Nadzemní hydrant s víčky a šrouby.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    0.42,
+    0.83,
+    0.38
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/J04_hydrant.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 2706,
+     "verts": 3029,
+     "draws": 1,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#bd1b16",
+       "tiers": {
+        "one": {
+         "url": "/_blob/17adb7586bc0e269bacc4351f118bf4e",
+         "bytes": 162816,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 129400,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.42,
+      "source_chars": 927,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  },
+  {
+   "id": "J05_lavicka",
+   "name": "Parková lavička s litinovými bočnicemi a laťkami",
+   "category": "Město a ulice",
+   "description": "Parková lavička s litinovými bočnicemi a laťkami.",
+   "inspiration": {
+    "kind": "vlastní nápad",
+    "note": "Rychlý test šíře jazyka Sculta 13. 12. 2026: bez předlohy, bez textur, bez iterace vzhledu."
+   },
+   "size_m": [
+    1.8,
+    0.949,
+    0.668
+   ],
+   "dynamic": false,
+   "motion": "Statický předmět.",
+   "states": [],
+   "joints": [],
+   "thumb": "png/J05_lavicka.png",
+   "iterations": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "label": "v1: rychlý test ve Scultě, geometrie s barvami materiálů, bez textur.",
+     "tris": 9224,
+     "verts": 8148,
+     "draws": 3,
+     "skins": [
+      {
+       "id": "v1",
+       "name": "Barvy materiálů (bez textur)",
+       "swatch": "#976a41",
+       "tiers": {
+        "one": {
+         "url": "/_blob/20cdbe5ae82bd56b317ec4e0532bcfd4",
+         "bytes": 323584,
+         "gzip": null,
+         "gpu_textures": 0,
+         "gpu_geometry": 371424,
+         "cpu_decoded": 0
+        }
+       }
+      }
+     ],
+     "work": {
+      "minutes": 2,
+      "estimate": true,
+      "runs": 1,
+      "build_s": 0.27,
+      "source_chars": 1165,
+      "note": "Celý inventář 50 kusů vznikl asi za 90 minut; čas na kus je průměr, ne měření."
+     }
+    }
+   ]
+  }
+ ]
+}

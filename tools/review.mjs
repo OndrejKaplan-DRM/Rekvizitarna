@@ -53,7 +53,7 @@ for (const view of views) {
     const w = vw.w || 900, h = vw.h || 900;
     v.resize(w, h);
     v.setClay(!!vw.clay); v.setWire(!!vw.wire);
-    for (const [id, x] of Object.entries(vw.rig || {})) { const r = v.rigs[id]; if (r) { r.x = x; r.target = x; r.v = 0; } }
+    for (const [id, r] of Object.entries(v.rigs)) { const x = (vw.rig || {})[id] ?? 0; r.x = x; r.target = x; r.v = 0; }
     v.setView(vw.yaw, vw.pitch, vw.dist ?? 2.4, vw.target ?? null);
     for (let i = 0; i < (vw.frames || 2); i++) v.tick(vw.dt ?? 1 / 30);
     const info = v.info().render;

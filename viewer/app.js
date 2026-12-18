@@ -185,7 +185,7 @@ function renderCard() {
     row('Běhů sestavení', w.runs != null ? nf(w.runs) : '–'),
     row('Délka zdrojů', w.source_chars ? `${nf(w.source_chars)} znaků` : '–'),
     row('Sestavení (stroj)', w.build_s != null ? `${nf(w.build_s, 1)} s${w.steps ? ' (' + Object.entries(w.steps).map(([k, x]) => `${k} ${nf(x, 1)} s`).join(', ') + ')' : ''}` : '–', false)),
-    w.note ? h('p', { class: 'note' }, w.note) : null);
+    ...(w.note ? [h('p', { class: 'note' }, w.note)] : []));
   const ins = o.inspiration || {};
   c.append(h('h3', {}, 'Odkud'), h('p', { class: 'note' }, h('b', {}, (ins.kind || 'vlastní nápad') + '. '), ins.note || ''));
   c.append(h('h3', {}, 'Pohyb a stavy'), h('p', { class: 'note' }, h('b', {}, o.dynamic ? 'Dynamický. ' : 'Statický. '), o.motion || 'Nehýbe se.'));

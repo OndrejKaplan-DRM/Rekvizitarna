@@ -59,17 +59,17 @@ export function createViewer(canvas, opt = {}) {
     if (staging) { scene.remove(staging); staging.traverse((o) => { o.geometry?.dispose(); o.material?.dispose?.(); }); staging = null; }
     if (!spec?.wall) return;
     const w = spec.wall;
-    const shape = new THREE.Shape();
-    shape.moveTo(-w.width / 2, 0); shape.lineTo(w.width / 2, 0); shape.lineTo(w.width / 2, w.height); shape.lineTo(-w.width / 2, w.height); shape.lineTo(-w.width / 2, 0);
-    const hole = new THREE.Path();
     const [ow, oh] = w.opening;
-    hole.moveTo(-ow / 2, 0.0001); hole.lineTo(-ow / 2, oh); hole.lineTo(ow / 2, oh); hole.lineTo(ow / 2, 0.0001); hole.lineTo(-ow / 2, 0.0001);
-    shape.holes.push(hole);
-    const geo = new THREE.ExtrudeGeometry(shape, { depth: w.thickness, bevelEnabled: false });
-    geo.translate(0, 0, -w.thickness / 2);
     const mat = new THREE.MeshStandardMaterial({ color: w.color ?? 0xe9e5dd, roughness: 0.92 });
-    staging = new THREE.Mesh(geo, mat);
-    staging.castShadow = staging.receiveShadow = true;
+    staging = new THREE.Group();
+    const side = (w.width - ow) / 2;
+    for (const [sx, sy, px, py] of [[side, w.height, -(ow + side) / 2, w.height / 2], [side, w.height, (ow + side) / 2, w.height / 2],
+      [ow, w.height - oh, 0, oh + (w.height - oh) / 2]]) {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, w.thickness), mat);
+      m.position.set(px, py, 0);
+      m.castShadow = m.receiveShadow = true;
+      staging.add(m);
+    }
     scene.add(staging);
   }
 

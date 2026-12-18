@@ -50,8 +50,8 @@ def write(kind):
     hi = kind == 'hi'
     out = [f'# generováno z model.py ({kind}); neupravovat ručně',
            f'CORE = {lit(core(12 if hi else 2), 5)}',
-           f'S_ROS = {64 if hi else 8}',
-           f'S_LEV = {32 if hi else 6}']
+           f'S_ROS = {64 if hi else 12}',
+           f'S_LEV = {32 if hi else 8}']
     if hi:
         out.append(f'KEYHOLE = {lit(keyhole(), 5)}')
     os.makedirs(os.path.join(HERE, 'gen'), exist_ok=True)

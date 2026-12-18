@@ -34,8 +34,9 @@ def work_summary(it_dir, src_chars):
         build_s = r.get('s', 0)
         steps = {}
         for x in r.get('log', []):
-            k = x['cmd'].split()[0].replace('python3', x['cmd'].split()[1] if len(x['cmd'].split()) > 1 else 'python')
-            k = os.path.basename(k).replace('.py', '').replace('.mjs', '')
+            cmd = x['cmd']
+            k = next((n for key, n in (('bl_bake', 'zapékání'), ('compose', 'vzhledy'), ('review', 'snímky'),
+                                        ('sheet', 'snímky'), ('sculta', 'sculta'), ('model.py', 'model')) if key in cmd), 'jiné')
             steps[k] = round(steps.get(k, 0) + x['s'], 1)
     spans.sort()
     total, cur = 0.0, None
@@ -59,6 +60,9 @@ def iteration(obj_dir, it_dir, urls):
     meta_it = os.path.join(it_dir, 'iteration.json')
     if os.path.exists(meta_it):
         info.update(json.load(open(meta_it, encoding='utf-8')))
+        for sk in info.get('skins', []):
+            for t in sk['tiers'].values():
+                t['url'] = urls.get(t['url'], t['url'])
     comp = os.path.join(it_dir, 'out', 'compose.json')
     if os.path.exists(comp):
         c = json.load(open(comp, encoding='utf-8'))

@@ -19,93 +19,96 @@
  "skins": {
   "piskovec": {
    "name": "Pískovec s mechem",
-   "compose_s": 12.4,
+   "compose_s": 13.7,
    "tiers": {
     "hi": {
      "file": "A05_kasna_v02_piskovec_hi.glb",
-     "bytes": 1294756,
-     "gzip": 1217930,
+     "bytes": 970368,
+     "gzip": 893183,
      "gpu_textures": 67545769,
      "gpu_geometry": 117124,
      "cpu_decoded": 50659328
     },
     "mid": {
      "file": "A05_kasna_v02_piskovec_mid.glb",
-     "bytes": 528896,
-     "gzip": 452273,
+     "bytes": 451552,
+     "gzip": 375150,
      "gpu_textures": 17214121,
      "gpu_geometry": 117124,
      "cpu_decoded": 12910592
     },
     "low": {
      "file": "A05_kasna_v02_piskovec_low.glb",
-     "bytes": 263136,
-     "gzip": 186182,
+     "bytes": 253852,
+     "gzip": 177408,
      "gpu_textures": 4631209,
      "gpu_geometry": 117124,
      "cpu_decoded": 3473408
     }
-   }
+   },
+   "swatch": "#695f4b"
   },
   "mramor": {
    "name": "Bílý mramor",
-   "compose_s": 10.1,
+   "compose_s": 9.5,
    "tiers": {
     "hi": {
      "file": "A05_kasna_v02_mramor_hi.glb",
-     "bytes": 1117372,
-     "gzip": 1040416,
+     "bytes": 1017852,
+     "gzip": 940944,
      "gpu_textures": 67545769,
      "gpu_geometry": 117124,
      "cpu_decoded": 50659328
     },
     "mid": {
      "file": "A05_kasna_v02_mramor_mid.glb",
-     "bytes": 484564,
-     "gzip": 408138,
+     "bytes": 476512,
+     "gzip": 399617,
      "gpu_textures": 17214121,
      "gpu_geometry": 117124,
      "cpu_decoded": 12910592
     },
     "low": {
      "file": "A05_kasna_v02_mramor_low.glb",
-     "bytes": 263336,
-     "gzip": 186410,
+     "bytes": 262404,
+     "gzip": 185589,
      "gpu_textures": 4631209,
      "gpu_geometry": 117124,
      "cpu_decoded": 3473408
     }
-   }
+   },
+   "swatch": "#a5a59e"
   },
   "bronz": {
    "name": "Patinovaný bronz",
-   "compose_s": 8.7,
+   "compose_s": 8.4,
    "tiers": {
     "hi": {
      "file": "A05_kasna_v02_bronz_hi.glb",
-     "bytes": 1159480,
-     "gzip": 1082874,
+     "bytes": 1061608,
+     "gzip": 984802,
      "gpu_textures": 67545769,
      "gpu_geometry": 117124,
      "cpu_decoded": 50659328
     },
     "mid": {
      "file": "A05_kasna_v02_bronz_mid.glb",
-     "bytes": 488692,
-     "gzip": 411806,
+     "bytes": 481596,
+     "gzip": 404981,
      "gpu_textures": 17214121,
      "gpu_geometry": 117124,
      "cpu_decoded": 12910592
     },
     "low": {
      "file": "A05_kasna_v02_bronz_low.glb",
-     "bytes": 265620,
-     "gzip": 188722,
+     "bytes": 264940,
+     "gzip": 187843,
      "gpu_textures": 4631209,
      "gpu_geometry": 117124,
      "cpu_decoded": 3473408
     }
-   }
+   },
+   "swatch": "#505540"
   }
  },
  "tiers": {
@@ -128,6 +131,6 @@
    "w_proudy"
   ]
  },
- "raster_s": 0.4,
- "total_s": 38.6
+ "raster_s": 0.5,
+ "total_s": 38.3
 }

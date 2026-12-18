@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-18",
+ "sheet": "review/r4_sheet.jpg",
+ "scores": {"Silueta a proporce": 4, "Detail a rytmus": 4, "Materiál a stáří": 3, "Hospodárnost": 4, "Technická čistota": 4, "Pohyb a stavy": 3},
+ "notes": [
+  "Gotický typ je čitelný i z dálky: osmiboká nádrž s římsou a stupněm, osmiboký dřík s listovou hlavicí, dvě mísy s chrliči a fiála s kraby a kytkou.",
+  "Kružby (dva lomené oblouky s trojlistem a čtyřlist v kruhu), nárožní sloupky, spáry římsy, odštěpky, jazyky pod mísami a slepé oblouky fiály nestojí ani jeden trojúhelník: jsou v normálové mapě a AO.",
+  "1 520 △ kamene + 174 △ vody, 3 volání kreslení; v1 měla 10 238 △ bez textur. Smazáno 96 neviditelných ploch (dna, styky dílů).",
+  "Zblízka je pískovec trochu hladký: chybí jemná eroze, barevné rozdíly jednotlivých kamenů jsou slabé. Chrliče jsou zblízka hranaté hranoly.",
+  "Voda teče (posun textury proudů 1,6 m/s, vlnění hladin), ale v místě dopadu chybí odstřik a kruhy na hladině."
+ ],
+ "next": ["jemná eroze a vrstvy pískovce v reliéfu, výraznější odstíny kamenů", "odstřik a kruhy na hladině v místě dopadu proudů", "chrliče kulaté (6 stěn) nebo maskarony do siluety"]
+}
